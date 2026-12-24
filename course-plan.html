@@ -3,25 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Course Plan Designer | isiva.in</title>
+<title>Course Plan Designer — Dr. I. Siva</title>
+<meta name="description" content="Free course plan designer for any college. Fill in your course and download a formatted PDF.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/vsalvino/computer-modern@main/fonts/serif.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
 :root{
-  --navy:#161616;
-  --navy-deep:#161616;
-  --parchment:#f7f5f2;
+  --navy:#0f3f3b;
+  --navy-deep:#0f3f3b;
+  --parchment:#eef4f1;
   --panel:#ffffff;
-  --gold:#b98b6e;
-  --gold-light:#ead9cc;
+  --gold:#d9562a;
+  --gold-light:#f3dc94;
   --sdg:#1a7a5e;
   --sdg-light:#cdeadf;
-  --ink:#161616;
-  --muted:#6b665f;
-  --line:#e7e2da;
+  --ink:#0f3f3b;
+  --muted:#4a5956;
+  --line:#d5dedb;
   --danger:#a4453a;
   --good:#3f7255;
   --radius:10px;
@@ -35,7 +34,7 @@ body{
   color:var(--ink);
 }
 h1,h2,h3{font-family:Georgia,'Times New Roman',serif; margin:0 0 6px;}
-a{color:var(--navy);}
+a{color:var(--ink);}
 
 header.app-header{
   background:linear-gradient(135deg,var(--navy-deep),var(--navy));
@@ -49,7 +48,7 @@ header.app-header{
   border-bottom:3px solid var(--gold);
 }
 header.app-header .brand{display:flex; flex-direction:column;}
-header.app-header .brand small{color:var(--gold-light); letter-spacing:.08em; text-transform:uppercase; font-size:11px;}
+header.app-header .brand small{color:var(--gold-light);   font-size:11px;}
 header.app-header .brand h1{font-size:20px; color:#fff;}
 header.app-header .actions{display:flex; gap:10px; flex-wrap:wrap;}
 button, select, input, textarea{font-family:inherit; font-size:14px;}
@@ -67,9 +66,9 @@ button, select, input, textarea{font-family:inherit; font-size:14px;}
 .btn.primary{background:var(--gold); color:var(--navy-deep);}
 .btn.primary:hover{background:var(--gold-light);}
 .btn.small{padding:5px 10px; font-size:12px;}
-.btn.ghost{border-color:var(--line); color:var(--navy); background:#fff;}
+.btn.ghost{border-color:var(--line); color:var(--ink); background:var(--bg);}
 .btn.ghost:hover{background:var(--parchment);}
-.btn.danger{border-color:var(--danger); color:var(--danger); background:#fff;}
+.btn.danger{border-color:var(--danger); color:var(--danger); background:var(--bg);}
 .btn.danger:hover{background:var(--danger); color:#fff;}
 
 .layout{display:flex; align-items:flex-start; max-width:1440px; margin:0 auto;}
@@ -81,7 +80,7 @@ nav.toc{
   color:#cfd6e6;
   padding:18px 0 60px;
 }
-nav.toc .grp-label{padding:14px 20px 4px; font-size:10.5px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold-light); opacity:.8;}
+nav.toc .grp-label{padding:14px 20px 4px; font-size:10.5px;   color:var(--gold-light); opacity:.8;}
 nav.toc a{
   display:block; color:#cfd6e6; text-decoration:none;
   padding:7px 20px; font-size:12.5px; border-left:3px solid transparent;
@@ -98,14 +97,14 @@ main{flex:1; padding:28px 32px 80px; min-width:0;}
   scroll-margin-top:16px;
 }
 .section.sdg{border-left:4px solid var(--sdg);}
-.section h2{font-size:18px; color:var(--navy); border-bottom:2px solid var(--gold-light); padding-bottom:8px; margin-bottom:16px;}
+.section h2{font-size:18px; color:var(--ink); border-bottom:2px solid var(--gold-light); padding-bottom:8px; margin-bottom:16px;}
 .section.sdg h2{border-bottom-color:var(--sdg-light); color:var(--sdg);}
 .section .hint{color:var(--muted); font-size:12.5px; margin:-10px 0 14px;}
 .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px;}
 .field{display:flex; flex-direction:column; gap:5px;}
-.field label{font-size:12.5px; font-weight:600; color:var(--muted); text-transform:uppercase; letter-spacing:.03em;}
+.field label{font-size:12.5px; font-weight:600; color:var(--muted);  }
 .field input, .field select, .field textarea{
-  border:1px solid var(--line); border-radius:4px; padding:8px 10px; background:#fff; color:var(--ink);
+  border:1px solid var(--line); border-radius:4px; padding:8px 10px; background:var(--bg); color:var(--ink);
 }
 .field textarea{resize:vertical; min-height:56px;}
 .field input:focus, .field select:focus, .field textarea:focus{outline:2px solid var(--gold-light); border-color:var(--gold);}
@@ -114,17 +113,17 @@ table.data{width:100%; border-collapse:collapse; margin-top:10px; font-size:13px
 table.data th{background:var(--navy); color:#fff; text-align:left; padding:8px; font-size:12px;}
 .section.sdg table.data th{background:var(--sdg);}
 table.data td{border:1px solid var(--line); padding:6px; vertical-align:top;}
-table.data td input, table.data td select, table.data td textarea{width:100%; border:1px solid transparent; padding:4px 6px; background:#faf8f2;}
-table.data td input:focus, table.data td select:focus, table.data td textarea:focus{border-color:var(--gold); background:#fff;}
-table.data tr:nth-child(even) td{background:#fbfaf6;}
+table.data td input, table.data td select, table.data td textarea{width:100%; border:1px solid transparent; padding:4px 6px; background:var(--tint);}
+table.data td input:focus, table.data td select:focus, table.data td textarea:focus{border-color:var(--gold); background:var(--bg);}
+table.data tr:nth-child(even) td{background:var(--bg);}
 .row-actions{display:flex; gap:4px; justify-content:center;}
 
 .pill{display:inline-block; background:var(--gold-light); color:var(--navy-deep); font-size:11px; font-weight:700; border-radius:20px; padding:2px 10px; margin-left:8px;}
 .pending-flag{background:#fbe9c6; border:1px solid var(--gold); color:#7a5a1c; padding:8px 12px; border-radius:4px; font-size:12.5px; margin-bottom:12px;}
 .welcome-flag{background:var(--sdg-light); border:1px solid var(--sdg); color:#12503c; padding:8px 12px; border-radius:4px; font-size:12.5px; margin-bottom:12px;}
-.unit-block{border:1px solid var(--line); border-radius:6px; padding:14px; margin-bottom:14px; background:#fdfcf9;}
+.unit-block{border:1px solid var(--line); border-radius:6px; padding:14px; margin-bottom:14px; background:var(--bg);}
 .unit-block-header{display:flex; justify-content:space-between; align-items:flex-end; gap:12px; margin-bottom:10px;}
-.unit-block-header input{font-weight:700; font-size:14.5px; border:1px solid var(--line); background:#fff; color:var(--navy); padding:8px 10px; border-radius:4px; width:100%;}
+.unit-block-header input{font-weight:700; font-size:14.5px; border:1px solid var(--line); background:var(--bg); color:var(--ink); padding:8px 10px; border-radius:4px; width:100%;}
 .unit-block-header input:focus{outline:2px solid var(--gold-light); border-color:var(--gold);}
 .toolbar-row{display:flex; gap:8px; margin-top:12px; flex-wrap:wrap;}
 .two-col{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
@@ -133,56 +132,58 @@ table.data tr:nth-child(even) td{background:#fbfaf6;}
   .two-col{grid-template-columns:1fr;}
 }
 footer.app-footer{text-align:center; padding:26px; color:var(--muted); font-size:12px; line-height:1.7;}
-footer.app-footer b{color:var(--navy);}
+footer.app-footer b{color:var(--ink);}
 
 #printArea{display:none;}
 
 /* ===== Portal theme — neutral admin look (Option 1), terracotta accent, matches isiva.in ===== */
 :root{--r:8px}
-body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
-:focus-visible{outline:2px solid #8c5a3c;outline-offset:2px}
+body{font-family:var(--b),-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
+:focus-visible{outline:2px solid #bf3c12;outline-offset:2px}
 
 /* NOTE: the PDF is rendered from #printArea inside this same page, so nothing below styles bare h1/h2/h3/p/table/td elements. */
 body{background:var(--parchment)}
-header.app-header .brand h1,.section h2{font-family:'Inter',system-ui,sans-serif;letter-spacing:-.02em}
-header.app-header{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
-header.app-header .brand small{color:var(--muted);letter-spacing:.06em}
-header.app-header .brand small a{color:#8c5a3c !important}
-header.app-header .brand h1{color:var(--ink);font-weight:700;letter-spacing:-.03em}
-.btn{border-color:var(--line);background:#fff;color:var(--navy);border-radius:10px}
-.btn:hover{background:var(--parchment);color:var(--navy)}
+header.app-header .brand h1,.section h2{font-family:var(--b),sans-serif;}
+header.app-header{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
+header.app-header .brand small{color:var(--muted);}
+header.app-header .brand small a{color:#bf3c12 !important}
+header.app-header .brand h1{color:var(--ink);font-weight:700;}
+.btn{border-color:var(--line);background:var(--bg);color:var(--ink);border-radius:10px}
+.btn:hover{background:var(--parchment);color:var(--ink)}
 .btn.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
-.btn.primary:hover{background:#44403c;color:#fff}
-nav.toc{background:#fff;border-right:1px solid var(--line);color:var(--muted)}
-nav.toc .grp-label{color:var(--muted);opacity:1;letter-spacing:.1em}
+.btn.primary:hover{background:#14524c;color:#fff}
+nav.toc{background:var(--bg);border-right:1px solid var(--line);color:var(--muted)}
+nav.toc .grp-label{color:var(--muted);opacity:1;}
 nav.toc a{color:var(--muted)}
 nav.toc a:hover,nav.toc a.active{background:var(--parchment);border-left-color:var(--gold);color:var(--ink)}
-.section{border-radius:14px;box-shadow:0 1px 2px rgba(22,22,22,.04)}
+.section{border-radius:14px;box-shadow:0 1px 2px rgba(15,63,59,.04)}
 .section h2{border-bottom:1px solid var(--line);font-weight:700}
 .field input,.field select,.field textarea{border-radius:8px}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(185,139,110,.25)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,86,42,.25)}
 table.data th{background:var(--parchment);color:var(--ink);font-weight:600}
 .section.sdg table.data th{background:var(--sdg);color:#fff}
-table.data td input:focus,table.data td select:focus,table.data td textarea:focus{outline:none;box-shadow:0 0 0 2px rgba(185,139,110,.3)}
+table.data td input:focus,table.data td select:focus,table.data td textarea:focus{outline:none;box-shadow:0 0 0 2px rgba(217,86,42,.3)}
 .unit-block{border-radius:12px}
 .section{overflow-x:auto}
-.unit-block-header input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(185,139,110,.25)}
+.unit-block-header input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,86,42,.25)}
 
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/portal.css">
 </head>
-<body>
+<body class="tool-page">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="pla" width="32" height="32" patternUnits="userSpaceOnUse"><rect width="32" height="32" fill="#a93410"/><path d="M0 5H32M0 21H32" stroke="#ee7a4c" stroke-width="7"/><path d="M8 0V32M24 0V32" stroke="#d9562a" stroke-width="5"/></pattern></defs></svg><header class="top"><div class="wrap"><a class="brand" href="index.html">Dr. I. Siva<small>Researcher | Academician | Leader</small></a><button class="burger" type="button" aria-expanded="false">Menu</button><ul class="nav"><li><a href="index.html">Home</a></li>
+<li><button type="button" aria-expanded="false">Research</button><ul><li><a href="research.html">Overview</a></li><li><a href="cv.html">Profile &amp; CV</a></li><li><a href="publications.html">Publications</a></li><li><a href="highlights.html">Highlights</a></li><li><a href="research-direction.html">Pathway</a></li><li><a href="collaborate.html">Collaborate</a></li></ul></li>
+<li><button type="button" aria-expanded="false">Teaching</button><ul><li><a href="classroom.html">Classroom</a></li><li><a href="entrepreneurship.html">Entrepreneurship</a></li><li><a href="events.html">Events</a></li></ul></li>
+<li class="on"><button type="button" aria-expanded="false">Societal</button><ul><li><a href="obe-portal.html">OBE Training</a></li><li><a href="co-training.html">CO-Training</a></li><li><a href="course-plan.html" aria-current="page">Course Plan Generation</a></li><li><a href="funding.html">Funding Guide</a></li></ul></li>
+<li><a href="contact.html">Contact me</a></li></ul></div></header>
 
-<header class="app-header">
-  <div class="brand">
-    <small><a href="index.html" style="color:var(--gold-light);text-decoration:none;">&larr; isiva.in</a> &middot; Free for the teaching &amp; learning community</small>
-    <h1>Course Plan Designer</h1>
-  </div>
-  <div class="actions">
-    <button class="btn ghost" id="saveDraftBtn">Save draft</button>
-    <button class="btn ghost" id="loadDraftBtn">Load draft</button>
-    <button class="btn primary" id="downloadPdfBtn">Download PDF</button>
-  </div>
-</header>
+<section class="page-hero"><div><h1>Course plan designer</h1><p>Fill in your course and download a formatted plan as a PDF. It works for any institution, and your draft stays on your own device.</p><div class="btns">
+    <button class="btn primary" id="downloadPdfBtn">Download PDF</button><button class="btn btn--ghost" id="saveDraftBtn">Save draft</button>
+    <button class="btn btn--ghost" id="loadDraftBtn">Load draft</button>
+  </div></div><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#pla)"/></svg></section>
 
 <div class="layout">
   <nav class="toc" id="tocNav">
@@ -274,7 +275,7 @@ table.data td input:focus,table.data td select:focus,table.data td textarea:focu
           <label>Left Logo (college crest)</label>
           <input type="file" id="leftLogoInput" accept="image/*">
           <div id="leftLogoPreviewWrap" style="display:none;margin-top:8px;align-items:center;gap:10px;">
-            <img id="leftLogoPreview" style="height:52px;width:auto;border:1px solid var(--line);border-radius:4px;background:#fff;padding:3px;">
+            <img id="leftLogoPreview" style="height:52px;width:auto;border:1px solid var(--line);border-radius:4px;background:var(--bg);padding:3px;">
             <button class="btn danger small" id="removeLeftLogoBtn" type="button">Remove</button>
           </div>
         </div>
@@ -282,7 +283,7 @@ table.data td input:focus,table.data td select:focus,table.data td textarea:focu
           <label>Right Logo (optional)</label>
           <input type="file" id="rightLogoInput" accept="image/*">
           <div id="rightLogoPreviewWrap" style="display:none;margin-top:8px;align-items:center;gap:10px;">
-            <img id="rightLogoPreview" style="height:52px;width:auto;border:1px solid var(--line);border-radius:4px;background:#fff;padding:3px;">
+            <img id="rightLogoPreview" style="height:52px;width:auto;border:1px solid var(--line);border-radius:4px;background:var(--bg);padding:3px;">
             <button class="btn danger small" id="removeRightLogoBtn" type="button">Remove</button>
           </div>
         </div>
@@ -349,12 +350,12 @@ table.data td input:focus,table.data td select:focus,table.data td textarea:focu
     <section class="section" id="sec-po">
       <h2>8. Program Outcomes (POs) &amp; Program Specific Outcomes (PSOs)</h2>
       <p class="hint">POs 1&ndash;11 follow NBA's revised graduate attributes (GAPC v4.0, Washington Accord 2021 alignment) and default the same for every program. PSOs are program-specific &mdash; edit or add as needed.</p>
-      <h3 style="font-size:14px;color:var(--navy);margin-top:6px;">Program Outcomes</h3>
+      <h3 style="font-size:14px;color:var(--ink);margin-top:6px;">Program Outcomes</h3>
       <table class="data" id="poTable">
         <thead><tr><th style="width:70px">Code</th><th>Statement</th></tr></thead>
         <tbody></tbody>
       </table>
-      <h3 style="font-size:14px;color:var(--navy);margin-top:16px;">Program Specific Outcomes</h3>
+      <h3 style="font-size:14px;color:var(--ink);margin-top:16px;">Program Specific Outcomes</h3>
       <table class="data" id="psoTable">
         <thead><tr><th style="width:70px">Code</th><th>Statement</th><th style="width:40px"></th></tr></thead>
         <tbody></tbody>
@@ -386,14 +387,14 @@ table.data td input:focus,table.data td select:focus,table.data td textarea:focu
     <!-- 11. Books -->
     <section class="section" id="sec-books">
       <h2>11. Books</h2>
-      <h3 style="font-size:14px;color:var(--navy);">Textbooks</h3>
+      <h3 style="font-size:14px;color:var(--ink);">Textbooks</h3>
       <p class="hint">Paste the full citation into Details &mdash; the ISBN/DOI/ASIN is auto-detected from it where possible; edit or fill it in yourself if not. For ISBNs, click "Fetch Title/Author" to pull the title, author(s) and publisher/edition from Google Books, falling back to Open Library if Google has no match (best-effort, needs internet access; many regional or older editions aren't indexed by either). ASINs (Amazon's own codes) can't be auto-looked-up &mdash; there's no free public API for that &mdash; but they're still detected and flagged so you know to check Amazon manually.</p>
       <table class="data" id="textbookTable">
         <thead><tr><th style="width:50px">#</th><th>Details</th><th style="width:230px">ISBN / DOI / ASIN</th><th style="width:40px"></th></tr></thead>
         <tbody></tbody>
       </table>
       <div class="toolbar-row"><button class="btn ghost small" id="addTextbookBtn">+ Add Textbook</button></div>
-      <h3 style="font-size:14px;color:var(--navy);margin-top:18px;">Reference Books</h3>
+      <h3 style="font-size:14px;color:var(--ink);margin-top:18px;">Reference Books</h3>
       <table class="data" id="refbookTable">
         <thead><tr><th style="width:50px">#</th><th>Details</th><th style="width:230px">ISBN / DOI / ASIN</th><th style="width:40px"></th></tr></thead>
         <tbody></tbody>
@@ -409,7 +410,7 @@ table.data td input:focus,table.data td select:focus,table.data td textarea:focu
         <tbody></tbody>
       </table>
       <div class="toolbar-row"><button class="btn ghost small" id="addWebResBtn">+ Add Row</button></div>
-      <h3 style="font-size:14px;color:var(--navy);margin-top:18px;">Web Links for Similar Courses at Other Universities</h3>
+      <h3 style="font-size:14px;color:var(--ink);margin-top:18px;">Web Links for Similar Courses at Other Universities</h3>
       <table class="data" id="webOtherTable">
         <thead><tr><th style="width:50px">#</th><th>Course Title</th><th>University / Institute</th><th>Web Link</th><th style="width:40px"></th></tr></thead>
         <tbody></tbody>
@@ -449,13 +450,13 @@ table.data td input:focus,table.data td select:focus,table.data td textarea:focu
     <!-- 16. Field visits & expert lectures -->
     <section class="section" id="sec-outreach">
       <h2>16. Field Visits &amp; Expert Lectures</h2>
-      <h3 style="font-size:14px;color:var(--navy);">Field Visit Plan</h3>
+      <h3 style="font-size:14px;color:var(--ink);">Field Visit Plan</h3>
       <table class="data" id="fieldVisitTable">
         <thead><tr><th>Purpose</th><th>Proposed Place</th><th style="width:100px">Linked Topic/CO</th><th style="width:110px">Tentative Month</th><th style="width:160px">Outcome</th><th style="width:40px"></th></tr></thead>
         <tbody></tbody>
       </table>
       <div class="toolbar-row"><button class="btn ghost small" id="addFieldVisitBtn">+ Add Field Visit</button></div>
-      <h3 style="font-size:14px;color:var(--navy);margin-top:18px;">Expert Lecture (Proposed)</h3>
+      <h3 style="font-size:14px;color:var(--ink);margin-top:18px;">Expert Lecture (Proposed)</h3>
       <table class="data" id="expertLectureTable">
         <thead><tr><th style="width:170px">Expert Name &amp; Designation (proposed)</th><th>Organization</th><th>Proposed Topic</th><th style="width:110px">Tentative Month</th><th style="width:160px">Outcome</th><th style="width:40px"></th></tr></thead>
         <tbody></tbody>
@@ -466,7 +467,7 @@ table.data td input:focus,table.data td select:focus,table.data td textarea:focu
     <!-- 17. Course-linked outcomes -->
     <section class="section" id="sec-outcomes">
       <h2>17. Course-linked Outcomes, Real-world Application &amp; Future Scope</h2>
-      <h3 style="font-size:14px;color:var(--navy);">Publication / Patent / Product / Practice / Lab / Equipment / Exercise</h3>
+      <h3 style="font-size:14px;color:var(--ink);">Publication / Patent / Product / Practice / Lab / Equipment / Exercise</h3>
       <table class="data" id="courseOutcomesTable">
         <thead><tr><th style="width:170px">Type</th><th>Description</th><th style="width:40px"></th></tr></thead>
         <tbody></tbody>
@@ -483,7 +484,7 @@ table.data td input:focus,table.data td select:focus,table.data td textarea:focu
         <thead><tr><th style="width:70px">CO</th><th>Measurement Tool</th><th>Time of Measurement</th></tr></thead>
         <tbody></tbody>
       </table>
-      <h3 style="font-size:14px;color:var(--navy);margin-top:18px;">Assessment Methodologies</h3>
+      <h3 style="font-size:14px;color:var(--ink);margin-top:18px;">Assessment Methodologies</h3>
       <div class="grid">
         <div class="field"><label>Sessional Examination I (marks)</label><input type="number" id="marksSE1" value="50"></div>
         <div class="field"><label>Sessional Examination II (marks)</label><input type="number" id="marksSE2" value="50"></div>
@@ -499,7 +500,7 @@ table.data td input:focus,table.data td select:focus,table.data td textarea:focu
       <h2>19. Mark Allotment for CO Assessment</h2>
       <table class="data" id="markAllotTable"></table>
 
-      <h3 style="font-size:14px;color:var(--navy);margin-top:20px;">Attainment Calculation</h3>
+      <h3 style="font-size:14px;color:var(--ink);margin-top:20px;">Attainment Calculation</h3>
       <div class="grid">
         <div class="field" style="max-width:280px;">
           <label>Benchmark for Attainment Calculation (%)</label>
@@ -545,13 +546,13 @@ table.data td input:focus,table.data td select:focus,table.data td textarea:focu
         <div class="field"><label>Feedback / suggestions received from the previous handling teacher</label><textarea id="prevFeedback" rows="4"></textarea></div>
         <div class="field"><label>Actions taken / planned to close the gap</label><textarea id="prevActions" rows="4"></textarea></div>
       </div>
-      <h3 style="font-size:14px;color:var(--navy);margin-top:18px;">Training / Additional Upskilling Plan for the Present Handling Teacher</h3>
+      <h3 style="font-size:14px;color:var(--ink);margin-top:18px;">Training / Additional Upskilling Plan for the Present Handling Teacher</h3>
       <table class="data" id="upskillTable">
         <thead><tr><th>Training / Program</th><th style="width:150px">Mode</th><th style="width:140px">Tentative Month</th><th style="width:40px"></th></tr></thead>
         <tbody></tbody>
       </table>
       <div class="toolbar-row"><button class="btn ghost small" id="addUpskillBtn">+ Add Training</button></div>
-      <h3 style="font-size:14px;color:var(--navy);margin-top:18px;">Certification Programs (External) for Students Related to this Course</h3>
+      <h3 style="font-size:14px;color:var(--ink);margin-top:18px;">Certification Programs (External) for Students Related to this Course</h3>
       <table class="data" id="certTable">
         <thead><tr><th>Certification</th><th>Provider</th><th style="width:170px">Mode / Duration</th><th style="width:40px"></th></tr></thead>
         <tbody></tbody>
@@ -573,13 +574,13 @@ table.data td input:focus,table.data td select:focus,table.data td textarea:focu
     </section>
 
     <div class="toolbar-row" style="justify-content:center; margin-top:10px;">
-      <p class="hint" style="margin:0;">Use the "Download PDF" button in the header above to generate your course plan.</p>
+      <p class="hint" style="margin:0;">Use the "Download PDF" button at the top of the page to generate your course plan.</p>
     </div>
 
   </main>
 </div>
 
-<footer class="app-footer">Course Plan Designer &middot; a free tool for the teaching &amp; learning community &middot; <b>isiva.in</b> &middot; built to support NBA/OBE course-planning workflows for any institution, not only Mahendra Educational Institutions</footer>
+<section class="section cta-section"><div class="wrap"><h2>Free for every teacher and college. Use it, share it, and tell me how to improve it.</h2><div class="btns"><a class="btn" href="contact.html">Send a suggestion</a></div></div></section>
 
 <div id="printArea"></div>
 
@@ -594,8 +595,8 @@ table.data td input:focus,table.data td select:focus,table.data td textarea:focu
    ===================================================================== */
 const STANDARD_POS = [
   {code:"PO1", text:"Engineering Knowledge: Apply the knowledge of mathematics, natural science, computing, and engineering fundamentals and an engineering specialisation to the solution of complex engineering problems."},
-  {code:"PO2", text:"Problem Analysis: Identify, formulate, and analyse complex engineering problems, reaching substantiated conclusions with consideration for the holistic nature of the problem."},
-  {code:"PO3", text:"Design/Development of Solutions: Design creative solutions for complex engineering problems and design systems, components, or processes to meet identified needs, with appropriate consideration for public health and safety, and cultural, societal, and environmental factors, with sustainability intrinsic to the design."},
+  {code:"PO2", text:"Problem Analysis: Identify, formulate, and analyse complex engineering problems, reaching substantiated conclusions with consideration for sustainable development."},
+  {code:"PO3", text:"Design/Development of Solutions: Design creative solutions for complex engineering problems and design systems, components, or processes to meet identified needs, with consideration for public health and safety, whole-life cost, net zero carbon, culture, society, and the environment."},
   {code:"PO4", text:"Conduct Investigations of Complex Problems: Conduct investigations of complex engineering problems using research-based knowledge and research methods, including design of experiments, analysis and interpretation of data, and synthesis of information to provide valid conclusions."},
   {code:"PO5", text:"Engineering Tool Usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools, including prediction and modelling, to solve complex engineering problems, with an understanding of their limitations."},
   {code:"PO6", text:"The Engineer and the World: Analyse and evaluate societal and environmental aspects while solving complex engineering problems, considering their impact on sustainability with reference to economy, health, safety, legal frameworks, culture, and the environment."},
@@ -799,15 +800,17 @@ function renderInstituteSelectors(){
   $("customDeptName").addEventListener("input", e=> state.customDeptName = e.target.value);
 }
 
-function onInstituteOrDeptChange(){
+function onInstituteOrDeptChange(keepText){
   const inst = INSTITUTES[state.institute];
   const dept = currentDept();
+  if(!keepText){ // a loaded draft keeps its own Vision, Mission, PEOs and PSOs
   state.instVision = inst.vision || "";
   state.instMission = inst.mission || "";
   state.deptVision = dept.vision || "";
   state.deptMission = dept.mission || "";
   state.peos = JSON.parse(JSON.stringify(dept.peos || []));
   state.psos = JSON.parse(JSON.stringify(dept.psos || []));
+  }
   syncVMFields();
   renderPeoTable();
   renderPsoTable();
@@ -839,7 +842,7 @@ function renderDeptFlag(){
       "Welcome! This tool is free to use for any institution. Type your own Institute Name and Department Name above, and fill in your Vision, Mission, PEOs and PSOs in the sections below - everything is yours to edit."));
   } else if(!dept.configured){
     flagDiv.appendChild(el("div", {class:"pending-flag"},
-      "This department's Vision, Mission, PEOs and PSOs haven't been supplied yet. Standard POs are pre-filled (they're the same across all engineering programs), but the fields in sections 3, 7 and the PSO table are blank and editable - type them in, or send them to IQAC to add permanently to this tool."));
+      "This department's Vision, Mission, PEOs and PSOs haven't been supplied yet. Standard POs are pre-filled (they're the same across all engineering programs), but the fields in sections 3, 7 and the PSO table are blank and editable - type them in, or send them to Dr. I. Siva to add permanently to this tool."));
   }
 }
 
@@ -954,7 +957,7 @@ function renderMappingTable(){
   table.appendChild(thead);
   const tbody = el("tbody");
   state.cos.forEach(co=>{
-    const row = el("tr", {}, el("td", {text:co.code, style:"font-weight:700;background:#f3f0e6;"}));
+    const row = el("tr", {}, el("td", {text:co.code, style:"font-weight:700;background:var(--tint);"}));
     cols.forEach(col=>{
       const key = co.code + "|" + col;
       const sel = el("select", {});
@@ -1238,7 +1241,7 @@ function renderUnits(){
       cumHours += hrsNum;
       const descI = el("textarea",{rows:"2"}, t.desc); descI.value = t.desc; descI.addEventListener("input",()=>t.desc=descI.value);
       const refI = el("input",{type:"text", value:t.ref}); refI.addEventListener("input",()=>t.ref=refI.value);
-      const hrsI = el("input",{type:"number", value:t.hrs, min:"0", step:"0.5"}); hrsI.addEventListener("input",()=>{ t.hrs = hrsI.value; renderUnits(); });
+      const hrsI = el("input",{type:"number", value:t.hrs, min:"0", step:"0.5"}); hrsI.addEventListener("input",()=>{ t.hrs = hrsI.value; updateCumHours(); });
       const levelSel = el("select",{}); BLOOM_LEVELS.forEach(l=>levelSel.appendChild(el("option",{value:l,text:l}))); levelSel.value=t.level||BLOOM_LEVELS[0]; levelSel.addEventListener("change",()=>t.level=levelSel.value);
       const methodSel = el("select",{}); TEACHING_METHODS.forEach(m=>methodSel.appendChild(el("option",{value:m,text:m}))); methodSel.value=t.method; methodSel.addEventListener("change",()=>t.method=methodSel.value);
       const actSel = el("select",{}); ACTIVITIES.forEach(a=>actSel.appendChild(el("option",{value:a,text:a}))); actSel.value=t.activity; actSel.addEventListener("change",()=>t.activity=actSel.value);
@@ -1247,7 +1250,7 @@ function renderUnits(){
       tbody.appendChild(el("tr", {},
         el("td",{text:String(topicCounter), style:"text-align:center;font-weight:600;"}),
         el("td",{}, descI), el("td",{}, refI), el("td",{}, hrsI),
-        el("td",{text:String(cumHours), style:"text-align:center;"}),
+        el("td",{text:String(cumHours), class:"cum-hr", style:"text-align:center;"}),
         el("td",{}, levelSel),
         el("td",{}, methodSel), el("td",{}, actSel), el("td",{}, toolSel),
         el("td",{}, el("div",{class:"row-actions"}, delBtn))
@@ -1259,6 +1262,10 @@ function renderUnits(){
     container.appendChild(block);
   });
   if(typeof renderAssignTable === "function" && $("assignTable")) renderAssignTable();
+}
+function updateCumHours(){
+  const cells = document.querySelectorAll("#unitsContainer .cum-hr"); let sum = 0, i = 0;
+  state.units.forEach(u=>u.topics.forEach(t=>{ sum += Number(t.hrs)||0; if(cells[i]) cells[i].textContent = String(sum); i++; }));
 }
 $("addUnitBtn").addEventListener("click", ()=>{
   state.units.push({title:"Unit "+(state.units.length+1)+": ", topics:[{desc:"",ref:"",hrs:1,level:"Understand",method:TEACHING_METHODS[0],activity:ACTIVITIES[0],tool:TOOLS[0]}]});
@@ -1365,8 +1372,8 @@ function renderAssessPlanTable(){
   const tbody = $("assessPlanTable").querySelector("tbody");
   tbody.innerHTML = "";
   state.cos.forEach(co=>{
-    const toolI = el("input",{type:"text"});
-    const timeI = el("input",{type:"text"});
+    const toolI = el("input",{type:"text", value: co.assessTool || ""}); toolI.addEventListener("input",()=>co.assessTool=toolI.value);
+    const timeI = el("input",{type:"text", value: co.assessTime || ""}); timeI.addEventListener("input",()=>co.assessTime=timeI.value);
     tbody.appendChild(el("tr", {}, el("td",{text:co.code, style:"font-weight:700;"}), el("td",{}, toolI), el("td",{}, timeI)));
   });
 }
@@ -1397,7 +1404,7 @@ function renderMarkAllotTable(){
     row.dataset.co = co.code;
     tbody.appendChild(row);
   });
-  const totalRow = el("tr", {}, el("td",{text:"Total", style:"font-weight:700;background:#f3f0e6;"}),
+  const totalRow = el("tr", {}, el("td",{text:"Total", style:"font-weight:700;background:var(--tint);"}),
     el("td",{id:"totSe1",text:"0"}), el("td",{id:"totSe2",text:"0"}), el("td",{id:"totAssign",text:"0"}),
     el("td",{id:"totLabint",text:"0"}), el("td",{id:"totLabext",text:"0"}), el("td",{id:"totEndsem",text:"0"}), el("td",{id:"totAll",text:"0", style:"font-weight:700;"}));
   tbody.appendChild(totalRow);
@@ -1559,8 +1566,8 @@ $("saveDraftBtn").addEventListener("click", ()=>{
 $("loadDraftBtn").addEventListener("click", ()=>{
   const raw = localStorage.getItem("mei_course_plan_draft");
   if(!raw){ alert("No saved draft found on this device."); return; }
-  state = JSON.parse(raw);
-  renderAll();
+  try{ state = Object.assign({}, state, JSON.parse(raw)); }catch(err){ alert("That draft could not be read."); return; }
+  renderAll(true);
   alert("Draft loaded.");
 });
 
@@ -1588,7 +1595,7 @@ function buildPrintHtml(){
   let lessonRows = "";
   let cum = 0, tCount=0;
   state.units.forEach(u=>{
-    lessonRows += "<tr><td colspan=\"10\" style=\"background:#eee;font-weight:700;\">"+escapeHtml(u.title)+"</td></tr>";
+    lessonRows += "<tr><td colspan=\"10\" style=\"background:var(--tint);font-weight:700;\">"+escapeHtml(u.title)+"</td></tr>";
     u.topics.forEach(t=>{
       tCount++; cum += Number(t.hrs)||0;
       lessonRows += "<tr><td>"+tCount+"</td><td>"+escapeHtml(t.desc)+"</td><td>"+escapeHtml(t.ref)+"</td><td>"+t.hrs+"</td><td>"+cum+"</td><td>"+escapeHtml(t.method)+"</td><td>"+escapeHtml(t.activity)+"</td><td>"+escapeHtml(t.tool)+"</td></tr>";
@@ -1826,7 +1833,7 @@ function downloadPdf(){
   requestAnimationFrame(()=>{
     requestAnimationFrame(()=>{
       html2pdf().set(opt).from(printArea).save()
-        .then(()=>{ printArea.style.display = "none"; restoreButtons(); })
+        .then(()=>{ printArea.style.display = "none"; printArea.innerHTML = ""; restoreButtons(); })
         .catch((err)=>{
           restoreButtons();
           alert("PDF generation failed: " + (err && err.message ? err.message : err) + "\n\nPlease try again. If it keeps happening, use Save Draft, reload the page, Load Draft, then try downloading again.");
@@ -1855,10 +1862,10 @@ function populateAcademicYearOptions(){
   }
 }
 
-function renderAll(){
+function renderAll(keepText){
   populateAcademicYearOptions();
   renderInstituteSelectors();
-  onInstituteOrDeptChange();
+  onInstituteOrDeptChange(keepText);
   renderCourseMeta();
   renderCoTable();
   renderMappingTable();
@@ -1906,5 +1913,7 @@ bindSimpleFields();
 renderAll();
 setupTocSpy();
 </script>
+<footer class="foot"><div class="wrap"><div class="cols"><div><h4>Dr. I. Siva</h4><p>Principal, Mahendra Engineering College (Autonomous). Professor of Mechanical Engineering, specializing in natural fiber and polymer composite materials.</p></div><div><h4>Site</h4><ul><li><a href="index.html">Home</a></li><li><a href="research.html">Research</a></li><li><a href="classroom.html">Teaching</a></li><li><a href="obe-portal.html">Societal</a></li><li><a href="contact.html">Contact me</a></li></ul></div><div><h4>Profiles</h4><ul><li><a href="https://scholar.google.co.in/citations?hl=en&amp;user=6A0iRpQAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li><li><a href="https://www.scopus.com/authid/detail.uri?authorId=55091139100" target="_blank" rel="noopener">Scopus</a></li><li><a href="https://orcid.org/0000-0001-7505-1273" target="_blank" rel="noopener">ORCID</a></li><li><a href="https://www.webofscience.com/wos/author/record/340320" target="_blank" rel="noopener">Web of Science</a></li><li><a href="https://vidwan.inflibnet.ac.in/profile/167187" target="_blank" rel="noopener">Vidwan</a></li></ul></div></div><div class="end"><span>© <span id="year">2026</span> Dr. I. Siva. Srivilliputtur, Tamil Nadu, India.</span><span id="visits" hidden></span><span>isiva.in</span></div></div></footer>
+<script src="js/portal.js"></script>
 </body>
 </html>
