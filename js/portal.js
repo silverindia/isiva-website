@@ -8,3 +8,9 @@ document.addEventListener('click',e=>{if(!e.target.closest('.top')){shut();nav.c
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){shut();nav.classList.remove('open')}});
 document.querySelector('#year').textContent=new Date().getFullYear();
 }
+
+// Give every box a name for screen readers: its own label, or its table heading
+{const name=e=>{if(e.getAttribute('aria-label')||e.labels?.length||e.type==='hidden')return;const f=e.closest('.field')?.querySelector('label'),td=e.closest('td'),tb=td?.closest('table');let n=f?.textContent;
+if(!n&&tb){const h=tb.querySelectorAll('thead th')[td.cellIndex]?.textContent.trim(),r=td.parentNode.cells[0],v=r&&(r.querySelector('input')?.value||r.textContent.trim());n=[r!==td&&v,h].filter(Boolean).join(', ')}
+n=(n||e.placeholder||e.closest('div')?.previousElementSibling?.textContent||'').trim().slice(0,90);if(n)e.setAttribute('aria-label',n)};
+const all=()=>document.querySelectorAll('input,select,textarea').forEach(name);let w;all();new MutationObserver(()=>{clearTimeout(w);w=setTimeout(all,200)}).observe(document.body,{childList:true,subtree:true})}
