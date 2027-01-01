@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OBE Training — Dr. I. Siva</title>
-<meta name="description" content="Free, open five-module OBE training for engineering faculty, updated for the 11 NBA Programme Outcomes (GAPC v4.0). No registration.">
+<meta name="description" content="Free, open seven-module OBE training for engineering faculty, updated for the 11 NBA Programme Outcomes (GAPC v4.0). No registration.">
 
 <style>
 :root {
@@ -443,8 +443,14 @@ body {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap">
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/portal.css">
+<link rel="canonical" href="https://www.isiva.in/obe-portal.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="theme-color" content="#0f3f3b">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Dr. I. Siva"><meta property="og:title" content="OBE Training — Dr. I. Siva"><meta property="og:description" content="Free, open seven-module OBE training for engineering faculty, updated for the 11 NBA Programme Outcomes (GAPC v4.0). No registration."><meta property="og:url" content="https://www.isiva.in/obe-portal.html"><meta property="og:image" content="https://www.isiva.in/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_IN"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "Outcome-based education training for teachers", "description": "Seven free modules on outcome-based education: Bloom's levels, course outcomes, CO-PO mapping, attainment, WKs, SDGs and course planning.", "inLanguage": "en", "isAccessibleForFree": true, "educationalCredentialAwarded": "Certificate of completion", "provider": {"@id": "https://www.isiva.in/#siva", "@type": "Person", "name": "Dr. I. Siva", "url": "https://www.isiva.in/"}, "offers": {"@type": "Offer", "price": 0, "priceCurrency": "INR", "category": "Free"}, "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "PT6H"}}</script>
 </head>
 <body class="tool-page">
+<a class="skip" href="#main">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="graph" width="40" height="69" patternUnits="userSpaceOnUse"><rect width="40" height="69" fill="#16302e"/><path d="M20 0V12L40 23V46L20 58V69M20 12L0 23V46L20 58" fill="none" stroke="#86c5b8" stroke-width="2"/><g fill="#f3dc94"><circle cx="20" cy="12" r="3.5"/><circle cx="20" cy="58" r="3.5"/><circle cx="0" cy="23" r="3.5"/><circle cx="40" cy="23" r="3.5"/><circle cx="0" cy="46" r="3.5"/><circle cx="40" cy="46" r="3.5"/></g></pattern></defs></svg><header class="top"><div class="wrap"><a class="brand" href="index.html">Dr. I. Siva<small>Researcher | Academician | Leader</small></a><button class="burger" type="button" aria-expanded="false">Menu</button><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="updates.html">What's new</a></li>
 <li><button type="button" aria-expanded="false">Research</button><ul><li><a href="research.html">Overview</a></li><li><a href="cv.html">Profile &amp; CV</a></li><li><a href="publications.html">Publications</a></li><li><a href="highlights.html">Highlights</a></li><li><a href="research-direction.html">Pathway</a></li><li><a href="collaborate.html">Collaborate</a></li></ul></li>
 <li><button type="button" aria-expanded="false">Teaching</button><ul><li><a href="classroom.html">Classroom</a></li><li><a href="entrepreneurship.html">Entrepreneurship</a></li><li><a href="events.html">Events</a></li></ul></li>
@@ -452,20 +458,21 @@ body {
 <li><a href="contact.html">Contact me</a></li></ul></div></header>
 
 
-<section class="page-hero"><div><h1>Outcome-based education, free training for teachers</h1><p>Five modules, 22 short lessons and 59 quiz questions, updated for the 11 NBA Programme Outcomes (GAPC v4.0). About 255 minutes in all. No registration: just open and learn.</p></div><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#graph)"/></svg></section><div id="portal-main"><div class="portal-wrap">
+<section class="page-hero"><div><h1>Outcome-based education, free training for teachers</h1><p>Seven modules, 33 short lessons and 79 quiz questions, updated for NBA’s 11 POs and 9 WKs (GAPC v4.0) and the SDGs. About 350 minutes in all. No registration: just open and learn.</p></div><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#graph)"/></svg></section><div id="main" role="main" tabindex="-1"><div id="portal-main"><div class="portal-wrap">
 
   <!-- PROGRESS -->
   <div class="progress-wrap">
     <span class="progress-label">Your progress</span>
     <div class="progress-track"><div class="progress-fill" id="prog-fill" style="width:0%"></div></div>
     <span class="progress-pct" id="prog-pct">0%</span>
-    <span class="cert-badge" id="cert-badge">All modules complete</span>
+    <button type="button" class="cert-badge" id="cert-badge" onclick="openCertificate()">Get your certificate</button>
   </div>
 
   <!-- TAB NAV -->
   <div class="tab-nav">
     <button class="tab-btn active" onclick="showView('modules',this)">All Modules</button>
     <button class="tab-btn" onclick="showView('overview',this)">Programme Guide</button>
+    <button class="tab-btn" id="ct-tab" onclick="showView('certificate',this)">Certificate</button>
     <button class="tab-btn" onclick="showView('matrix-tool',this)">CO-PO Matrix Tool</button>
     <button class="tab-btn" onclick="showView('attainment-tool',this)">Attainment Calculator</button>
   </div>
@@ -539,7 +546,7 @@ body {
 <tr><td>PO11</td><td>Life-Long Learning</td></tr>
             </table>
 
-            <h3>1.5 Moving your old CO-PO matrix to the new POs</h3><p>If your course files still use 12 POs, renumber them as follows. Re-check each old PO6 and PO7 mapping, because both now fall under PO6.</p><table class="data-table"><tr><th>Earlier list (12 POs)</th><th>GAPC v4.0 list (11 POs)</th></tr>
+            <p>Behind the POs are nine Knowledge and Attitude Profiles, WK1 to WK9. Module 6 explains them and links them to the SDGs.</p><h3>1.5 Moving your old CO-PO matrix to the new POs</h3><p>If your course files still use 12 POs, renumber them as follows. Re-check each old PO6 and PO7 mapping, because both now fall under PO6.</p><table class="data-table"><tr><th>Earlier list (12 POs)</th><th>GAPC v4.0 list (11 POs)</th></tr>
 <tr><td>PO1–PO4</td><td>PO1–PO4, same themes with revised wording</td></tr><tr><td>PO5 Modern Tool Usage</td><td>PO5 Engineering Tool Usage</td></tr>
 <tr><td>PO6 Engineer and Society + PO7 Environment and Sustainability</td><td><strong>PO6 The Engineer and the World</strong> (merged)</td></tr>
 <tr><td>PO8 Ethics</td><td>PO7 Ethics</td></tr><tr><td>PO9 Individual and Team Work</td><td>PO8 Individual and Collaborative Team Work</td></tr><tr><td>PO10 Communication</td><td>PO9 Communication</td></tr><tr><td>PO11 Project Management and Finance</td><td>PO10 Project Management and Finance</td></tr><tr><td>PO12 Life-Long Learning</td><td>PO11 Life-Long Learning</td></tr></table><h3>1.6 The revised NBA SAR (Tier I, GAPC v4.0)</h3><p>OBE now runs through the first three criteria. Tier II marks differ in places, so use the SAR format for your own tier from nbaind.org.</p><table class="data-table"><tr><th>Criterion</th><th>Name</th><th>Marks</th></tr><tr><td>1</td><td>Outcome-Based Curriculum</td><td>120</td></tr><tr><td>2</td><td>Outcome-Based Teaching Learning</td><td>120</td></tr><tr><td>3</td><td>Outcome-Based Assessment</td><td>120</td></tr><tr><td>4</td><td>Students' Performance</td><td>120</td></tr><tr><td>5</td><td>Faculty Information</td><td>100</td></tr><tr><td>6</td><td>Faculty Contributions</td><td>120</td></tr><tr><td>7</td><td>Facilities and Technical Support</td><td>100</td></tr><tr><td>8</td><td>Continuous Improvement</td><td>80</td></tr><tr><td>9</td><td>Student Support and Governance</td><td>120</td></tr><tr><td></td><td><strong>Total</strong></td><td><strong>1000</strong></td></tr></table><div class="callout green"><strong>New emphasis on sustainability:</strong> complex problems linked to sustainability goals (2.7) carry 20 marks, and evidence of addressing the SDGs (3.6) carries 10 marks.</div><h3>1.7 NBA vs NAAC — Key Differences</h3>
@@ -925,7 +932,7 @@ body {
               </table>
             </div>
 
-            <h3>3.2 CO Attainment Formula</h3>
+            <div class="callout"><strong>Do COs need to be mapped to WKs and SDGs too?</strong> Usually not directly. They follow through the POs. Module 6 shows how, with a practice lab.</div><h3>3.2 CO Attainment Formula</h3>
             <div class="callout"><strong>CO Attainment = (Direct Attainment × 0.80) + (Indirect Attainment × 0.20)</strong><br><br>
             <strong>Direct attainment</strong> = % of students scoring ≥ threshold marks in CO-mapped assessments<br>
             <strong>Indirect attainment</strong> = Average score from course-end student feedback survey (CO-wise)<br>
@@ -1089,6 +1096,49 @@ body {
       </div>
     </div>
 
+
+    <div class="module-card" id="card-6">
+      <div class="module-header" onclick="toggleModule(6)">
+        <div class="module-num" style="background:#e3eeea;color:#14524c;">6</div>
+        <div class="module-meta"><div class="module-title">WKs, SDGs and Integrated Mapping</div><div class="module-desc">Nine WKs · 17 SDGs · Strong and forced claims · Practice Lab</div></div>
+        <div class="module-right"><div class="module-time">55 min · 12 Qs</div><div class="module-status" id="status-6">Not started</div></div>
+        <span class="chevron" id="chev-6">▾</span>
+      </div>
+      <div class="module-body" id="body-6"><div class="inner-tabs"><button class="inner-tab active" data-tab="learn" onclick="innerTab(6,'learn',this)">Learn</button><button class="inner-tab" data-tab="tool" onclick="innerTab(6,'tool',this)">Practice Lab</button><button class="inner-tab" data-tab="quiz" onclick="innerTab(6,'quiz',this)">Quiz</button></div>
+        <div class="content-panel active" id="panel-6-learn"><div class="prose"><h3>6.1 Why WKs and SDGs now?</h3>
+<p>NBA’s revised format (GAPC v4.0) asks two questions beyond “what can the graduate do?” What knowledge and attitude lies behind it? And does it help society? The first is answered by nine <strong>Knowledge and Attitude Profiles (WK1 to WK9)</strong>, the second by the 17 <strong>UN Sustainable Development Goals (SDGs)</strong>.</p>
+<table class="data-table"><tr><th>In the Tier I SAR</th><th>What it asks</th></tr><tr><td>1.2.1</td><td>Curriculum revision that considers the WKs and POs</td></tr><tr><td>2.7</td><td>Complex problems linked to the SDGs (20 marks)</td></tr><tr><td>3.6</td><td>Evidence of addressing the SDGs (10 marks)</td></tr><tr><td>1.4.2</td><td>The CO–PO/PSO matrix, scored 1, 2, 3 or “-”</td></tr></table>
+<div class="callout amber"><strong>Notice what is missing.</strong> The August 2024 format asks for a CO–PO/PSO matrix. It does not ask for a separate CO–WK or CO–SDG matrix. Check the latest manual on nbaind.org before you submit.</div>
+<h3>6.2 Meet the nine WKs</h3><p>Choose your branch, then open each WK to see what it looks like in a real course.</p><div class="lx" id="lx-wk"></div>
+<h3>6.3 Try it: which WK is this?</h3><p>Six classroom activities. Choose the WK that each one shows best.</p><div class="lx" id="lx-match"></div>
+<h3>6.4 The chain: CO → PO → WK and SDG</h3><p>Each PO already names its WKs, so once a CO is mapped to a PO, the WKs follow. SDGs can be linked to POs in the same way, as a guide. This is the reference matrix used in the course plan tool.</p>
+<div style="overflow-x:auto"><table class="data-table"><tr><th>PO</th><th>Theme</th><th>WKs</th><th>Indicative SDGs</th></tr><tr><td><strong>PO1</strong></td><td>Engineering Knowledge</td><td>WK1–WK4</td><td>4, 9</td></tr><tr><td><strong>PO2</strong></td><td>Problem Analysis</td><td>WK1–WK4</td><td>6, 7, 9, 12, 13</td></tr><tr><td><strong>PO3</strong></td><td>Design and Development of Solutions</td><td>WK5</td><td>3, 6, 7, 9, 11, 12, 13</td></tr><tr><td><strong>PO4</strong></td><td>Investigation of Complex Problems</td><td>WK8</td><td>3, 6, 9, 13, 14, 15</td></tr><tr><td><strong>PO5</strong></td><td>Engineering Tool Usage</td><td>WK2, WK6</td><td>4, 9, 12</td></tr><tr><td><strong>PO6</strong></td><td>The Engineer and the World</td><td>WK1, WK5, WK7</td><td>1, 2, 3, 6, 7, 8, 10, 11, 12, 13, 14, 15</td></tr><tr><td><strong>PO7</strong></td><td>Ethics</td><td>WK9</td><td>5, 10, 16</td></tr><tr><td><strong>PO8</strong></td><td>Individual and Collaborative Teamwork</td><td>WK9*</td><td>5, 8, 10, 17</td></tr><tr><td><strong>PO9</strong></td><td>Communication</td><td>WK9*</td><td>4, 10, 17</td></tr><tr><td><strong>PO10</strong></td><td>Project Management and Finance</td><td>WK5, WK7*</td><td>8, 9, 12</td></tr><tr><td><strong>PO11</strong></td><td>Lifelong Learning</td><td>WK8</td><td>4, 8, 9</td></tr></table></div>
+<p>* Supplementary: NBA’s statement for this PO names no WK. The SDG links are illustrative, so validate them against your own curriculum.</p>
+<h3>6.5 SDGs without guesswork</h3><p>An SDG claim is sound when three things meet: a <strong>task</strong> students do, a <strong>goal</strong> it truly serves, and an <strong>assessment</strong> that leaves evidence. Open a goal to see where engineering touches it.</p><div class="lx" id="lx-sdg"></div>
+<h3>6.6 Try it: strong claim or forced claim?</h3><p>You are the evaluator. Would you accept these?</p><div class="lx" id="lx-judge"></div>
+<h3>6.7 Which mapping route suits your programme?</h3><table class="data-table"><tr><th>Route</th><th>How it works</th><th>Use it when</th></tr><tr><td><strong>Integrated</strong></td><td>Map COs to POs and PSOs only. WKs and SDGs follow through the matrix.</td><td>The syllabus was not written around WKs and SDGs. This is the case for most current syllabi.</td></tr><tr><td><strong>Direct</strong></td><td>Map COs to POs, to WKs and to SDGs.</td><td>The syllabus was designed with WKs and SDGs, and each link has evidence.</td></tr><tr><td><strong>Old format</strong></td><td>12 POs, with no WK or SDG mapping.</td><td>The programme still follows the earlier NBA format.</td></tr></table><div class="lx" id="lx-route"></div>
+<div class="callout green"><strong>Now practise.</strong> Open the <em>Practice Lab</em> tab above. Map a sample course, watch its WKs and SDGs appear, and compare your answer with ours.</div></div><div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primary" onclick="markComplete(6)">✓ Mark as Complete</button><button class="btn btn-outline" onclick="innerTab(6,'quiz',this.closest('.module-body').querySelector('[data-tab=quiz]'))">Take Quiz →</button></div></div>
+        <div class="content-panel" id="panel-6-quiz"><div id="quiz-6"></div></div><div class="content-panel" id="panel-6-tool"><div class="prose"><h3>Practice Lab: map a course the integrated way</h3><p>Click a cell to move through 1, 2, 3 and blank. Map only what the CO really develops. The WKs and indicative SDGs appear by themselves.</p></div><div class="lx" id="lx-lab"></div></div>
+      </div>
+    </div>
+
+    <div class="module-card" id="card-7">
+      <div class="module-header" onclick="toggleModule(7)">
+        <div class="module-num" style="background:#e3eeea;color:#14524c;">7</div>
+        <div class="module-meta"><div class="module-title">From Mapping to Course Plan</div><div class="module-desc">13 delivery methods · Class planner · Readiness checklist</div></div>
+        <div class="module-right"><div class="module-time">40 min · 8 Qs</div><div class="module-status" id="status-7">Not started</div></div>
+        <span class="chevron" id="chev-7">▾</span>
+      </div>
+      <div class="module-body" id="body-7"><div class="inner-tabs"><button class="inner-tab active" data-tab="learn" onclick="innerTab(7,'learn',this)">Learn</button><button class="inner-tab" data-tab="quiz" onclick="innerTab(7,'quiz',this)">Quiz</button></div>
+        <div class="content-panel active" id="panel-7-learn"><div class="prose"><h3>7.1 From the matrix to the classroom</h3><p>A matrix is a promise. The course plan shows how you will keep it: what is taught, how, with which activity, and how it is assessed. Plan in this order:</p><ol><li><strong>Outcome:</strong> which CO does this hour serve?</li><li><strong>Level:</strong> what must students do with it, on Bloom’s scale?</li><li><strong>Method:</strong> which way of teaching makes them do that?</li><li><strong>Activity and tool:</strong> what fits that method?</li><li><strong>Evidence:</strong> what will show that they learned it?</li></ol>
+<div class="callout amber"><strong>A common mistake</strong> is to start from the tool: “I have a quiz app, where can I use it?” Start from the outcome, and the tool will choose itself.</div>
+<h3>7.2 Thirteen content delivery methods</h3><p>Open a method to see its activities and tools, the levels it suits, and one thing to watch. The levels and minutes are suggestions, so adjust them to your class.</p><div class="lx" id="lx-dm"></div>
+<h3>7.3 Try it: plan one class</h3><p>Tell us about your class. You will get methods that suit it, then you can build the hour from more than one.</p><div class="lx" id="lx-plan"></div>
+<h3>7.4 Is your course plan ready?</h3><p>Tick what is true for your own course. Your ticks stay on this device.</p><div class="lx" id="lx-check"></div>
+<div class="callout green"><strong>Make your own.</strong> The <a href="course-plan.html">Course Plan Designer</a> follows these same steps. Choose your format, fill it in, and download a PDF. It is free and needs no registration.</div></div><div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primary" onclick="markComplete(7)">✓ Mark as Complete</button><button class="btn btn-outline" onclick="innerTab(7,'quiz',this.closest('.module-body').querySelector('[data-tab=quiz]'))">Take Quiz →</button></div></div>
+        <div class="content-panel" id="panel-7-quiz"><div id="quiz-7"></div></div>
+      </div>
+    </div>
   </div><!-- /view-modules -->
 
   <!-- ══════════════════════════════════════════ -->
@@ -1100,13 +1150,13 @@ body {
       <p style="font-size:17px;color:var(--muted);margin-bottom:28px">Who this portal is for, how to use it, and what you will achieve.</p>
       <table class="data-table">
         <tr><th>Audience</th><th>Recommended modules</th><th>Focus</th></tr>
-        <tr><td>Faculty (course designers)</td><td>All 5 modules</td><td>CO writing, mapping, assessment, reporting</td></tr>
-        <tr><td>HODs / Programme coordinators</td><td>Modules 1, 3, 5</td><td>PO attainment, CQI, SAR/SSR data</td></tr>
-        <tr><td>IQAC administrators</td><td>Modules 1, 5</td><td>Compliance, audit trail, documentation</td></tr>
-        <tr><td>External reviewers</td><td>Modules 3, 5</td><td>Attainment computation, trend data</td></tr>
+        <tr><td>Faculty (course designers)</td><td>All 7 modules</td><td>CO writing, mapping, assessment, reporting, course planning</td></tr>
+        <tr><td>HODs / Programme coordinators</td><td>Modules 1, 3, 5, 6</td><td>PO attainment, CQI, SAR/SSR data</td></tr>
+        <tr><td>IQAC administrators</td><td>Modules 1, 5, 6</td><td>Compliance, audit trail, documentation</td></tr>
+        <tr><td>External reviewers</td><td>Modules 3, 5, 6</td><td>Attainment computation, trend data</td></tr>
       </table>
       <div style="margin-top:24px" class="callout">
-        <strong>Completion criteria:</strong> Complete all 5 modules and score ≥ 60% in each quiz. Keep a record of completion for your IQAC file.
+        <strong>Completion criteria:</strong> Complete all 7 modules and score ≥ 60% in each quiz. Then open the Certificate tab, enter your name and download your certificate. Keep a copy for your IQAC file.
       </div>
       <div style="margin-top:20px">
         <h3 style="font-size:17px;font-weight:600;color:var(--ink);margin-bottom:12px">Accreditation coverage</h3>
@@ -1117,6 +1167,8 @@ body {
           <tr><td>3 — CO-PO Mapping</td><td>1.4.2, 1.5, 3.7, 3.8</td><td>2.6</td></tr>
           <tr><td>4 — Assessment Design</td><td>3.1–3.5</td><td>2.5, 2.6</td></tr>
           <tr><td>5 — Reporting &amp; CQI</td><td>3.8, 8</td><td>1.4, 6.5</td></tr>
+          <tr><td>6 — WKs, SDGs and Mapping</td><td>1.2.1, 1.4.2, 2.7, 3.6</td><td>–</td></tr>
+          <tr><td>7 — Course Plan</td><td>Criterion 2</td><td>2.3</td></tr>
         </table>
       </div>
     </div>
@@ -1156,6 +1208,26 @@ body {
     </div>
   </div>
 
+
+  <!-- VIEW: CERTIFICATE -->
+  <div id="view-certificate" style="display:none">
+    <div class="ct">
+      <div class="ct-side">
+        <h2>Certificate of completion</h2>
+        <p id="ct-lead"></p>
+        <ol id="ct-list"></ol>
+        <form id="ct-form">
+          <label>Your name, as it should be printed<input id="ct-name" autocomplete="name" maxlength="70" placeholder="Dr. A. Kavitha"></label>
+          <label>Department and college (optional)<input id="ct-org" autocomplete="organization" maxlength="140" placeholder="Department, College, City"></label>
+          <p class="ct-note">Your name stays in this browser. It is not sent to anyone.</p>
+          <div class="ct-row"><button class="btn btn-primary" id="ct-pdf">Download PDF</button><button class="btn btn-outline" type="button" id="ct-png">Download image</button></div>
+          <p id="ct-said" role="status"></p>
+        </form>
+      </div>
+      <figure><canvas id="ct-canvas" width="2480" height="1754" role="img" aria-label="Preview of the certificate"></canvas><figcaption>This is a self-study certificate. Your college decides how it counts in your records.</figcaption></figure>
+    </div>
+  </div>
+
   <!-- FOOTER -->
   <div class="portal-footer" style="margin-top:0">
     Developed by <a href="https://isiva.in" target="_blank">Dr. I. Siva</a> · Principal, Mahendra Engineering College · Professor of Mechanical Engineering<br>
@@ -1164,7 +1236,7 @@ body {
 
 </div><!-- /portal-wrap -->
 
-</div></div><!-- /portal-main --><section class="section cta-section"><div class="wrap"><h2>Free for every teacher and college. Use it, share it, and tell me how to improve it.</h2><div class="btns"><a class="btn" href="contact.html">Send a suggestion</a></div></div></section>
+</div></div><!-- /portal-main --></div><section class="section cta-section"><div class="wrap"><h2>Free for every teacher and college. Use it, share it, and tell me how to improve it.</h2><div class="btns"><a class="btn" href="contact.html">Send a suggestion</a></div><div class="credit"><h3>Free to use, with credit</h3><p>Any teacher or college may use, copy and adapt these lessons and forms at no cost. Please keep this line with them:</p><p class="line" id="creditLine">OBE training by Dr. I. Siva, www.isiva.in. Free to use with credit.</p><div class="row"><button type="button" class="btn btn--ghost" id="creditCopy">Copy the credit line</button><small id="creditSaid" role="status"></small></div></div></div></section><script>{const b=document.getElementById('creditCopy'),l=document.getElementById('creditLine'),t=document.getElementById('creditSaid');b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(l.textContent);t.textContent='Copied. Paste it where you use this.'}catch(e){const r=document.createRange();r.selectNodeContents(l);const s=getSelection();s.removeAllRanges();s.addRange(r);t.textContent='The line is selected. Copy it from here.'}})}</script>
 <script>
 // ── QUIZ DATA ──────────────────────────────────────────────────────────
 const QUIZZES = {
@@ -1236,22 +1308,47 @@ const QUIZZES = {
     { q:"In NAAC's seven-criteria framework, which one covers the OBE policy and faculty training?", opts:["1.1","2.6","6.5","3.2"], ans:2, exp:"NAAC Criterion 6.5 covers Institutional Quality Assurance — including IQAC activities, OBE policy, and faculty development/training." },
     { q:"If CO attainment has been below target for 3 consecutive years, the best action is:", opts:["Lower the target","Ignore as long as no peer team visit is scheduled","Formal CQI: revise CO or teaching approach, document in BoS minutes, monitor next year","Delete the CO from the course"], ans:2, exp:"Persistent non-attainment requires formal CQI action documented in BoS minutes, with explicit monitoring in the subsequent year." },
     { q:"The phrase 'act on the data' in OBE context means:", opts:["Increase student marks to show improvement","Report high numbers without supporting evidence","Use attainment results to drive real curriculum and teaching improvements","Submit data to the university annually"], ans:2, exp:"Accreditors value demonstrated improvement driven by data — not just high numbers. Evidence of action on low attainment is what closes the loop." }
+  ],
+  6: [
+    {"q": "What does a WK describe?", "opts": ["The knowledge or attitude behind a PO", "An extra outcome with its own attainment", "A unit of the syllabus", "A level of Bloom’s taxonomy"], "ans": 0, "exp": "WKs are NBA’s nine Knowledge and Attitude Profiles. They tell you what lies behind the POs."},
+    {"q": "How many WKs are there in the GAPC v4.0 format?", "opts": ["7", "8", "9", "11"], "ans": 2, "exp": "There are nine, WK1 to WK9. The POs number eleven."},
+    {"q": "Which WK is named in PO3, Design/Development of Solutions?", "opts": ["WK1", "WK5", "WK8", "WK9"], "ans": 1, "exp": "WK5 covers design, resource use, environmental impact and whole-life cost."},
+    {"q": "Students review recent papers and question a result. Which WK does this show?", "opts": ["WK2", "WK3", "WK6", "WK8"], "ans": 3, "exp": "WK8 is engagement with research literature and critical thinking."},
+    {"q": "In the integrated approach, what does the teacher map directly?", "opts": ["COs to WKs", "COs to POs and PSOs", "COs to SDGs", "WKs to SDGs"], "ans": 1, "exp": "Only COs to POs and PSOs. WKs and SDGs follow through the programme matrix."},
+    {"q": "When does the integrated approach suit best?", "opts": ["When the syllabus was not written around WKs and SDGs", "When there are no POs", "When the course has no assessment", "Only for laboratory courses"], "ans": 0, "exp": "Direct mapping would then be guesswork, so the links run through the POs."},
+    {"q": "Which SDG claim is the strongest?", "opts": ["The topic appears in the textbook", "The college supports all SDGs", "Students design a water filter and are marked on it", "The teacher mentioned it in class"], "ans": 2, "exp": "A task, a goal and an assessment meet in one place."},
+    {"q": "A CO is mapped to PO6. What should you do with the 12 indicative SDGs?", "opts": ["Claim all of them", "Keep only those with evidence", "Remove PO6", "Map each one at level 3"], "ans": 1, "exp": "The list is indicative. Keep the goals you can show evidence for."},
+    {"q": "What does the asterisk in the reference matrix mean?", "opts": ["The PO is optional", "The WK is supplementary and not named in NBA’s PO statement", "The SDG is compulsory", "The level is 3"], "ans": 1, "exp": "PO8, PO9 and PO10 name no WK in NBA’s text, so their WKs are supplementary."},
+    {"q": "In the Tier I SAR, which item covers evidence of addressing the SDGs?", "opts": ["1.4", "3.6", "5.1", "7.2"], "ans": 1, "exp": "Item 3.6 asks for evidence of addressing the SDGs. Item 2.7 covers complex problems linked to them."},
+    {"q": "Which PO–WK link is correct?", "opts": ["PO7 Ethics – WK9", "PO1 – WK8", "PO11 – WK3", "PO5 – WK7"], "ans": 0, "exp": "Ethics is supported by WK9."},
+    {"q": "A matrix shows every CO mapped at 3 to every PO. What does it tell an evaluator?", "opts": ["The course is excellent", "The mapping was not thought through", "The syllabus is complete", "WKs are attained"], "ans": 1, "exp": "Mapping everything hides what the course really does."}
+  ],
+  7: [
+    {"q": "What should you choose first when planning a class?", "opts": ["The tool", "The outcome and its Bloom level", "The classroom", "The quiz app"], "ans": 1, "exp": "The outcome decides the method. The tool comes last."},
+    {"q": "A topic is at the Analyse level. Which method suits it best?", "opts": ["Case-Based Learning", "Gamification", "Reading notes aloud", "Dictation"], "ans": 0, "exp": "A case asks students to break down a real situation and judge it."},
+    {"q": "Why might one class use two delivery methods?", "opts": ["To fill the lesson plan", "Because attention and purpose change during the hour", "Because NBA demands two", "To avoid assessment"], "ans": 1, "exp": "For example, a short interactive lecture, then Think–Pair–Share."},
+    {"q": "Which activity belongs to Flipped Classroom?", "opts": ["Role assignment", "Pre-class video", "Rubric review", "Live demo"], "ans": 1, "exp": "Students meet the content before class, often through a video."},
+    {"q": "A lesson is at Apply, but the assignment only asks for definitions. What is wrong?", "opts": ["Nothing", "The assignment is below the lesson’s level", "The lesson is too long", "The CO has no PO"], "ans": 1, "exp": "Assignments should ask for the same level or higher."},
+    {"q": "What makes Reflective Practice useful?", "opts": ["It saves chalk", "The teacher reads the exit tickets and acts on them", "It replaces the test", "It needs no time"], "ans": 1, "exp": "Feedback that nobody reads changes nothing."},
+    {"q": "Which part of the course plan shows continuous improvement?", "opts": ["The list of journals", "Last year’s attainment and the action taken", "The letterhead", "The web links"], "ans": 1, "exp": "It shows that data led to a change."},
+    {"q": "For a class of 120 students, which is easiest to run?", "opts": ["Micro-Teaching for all", "Think–Pair–Share", "Role Play for all", "One-to-one viva"], "ans": 1, "exp": "It needs no movement and no equipment, and everyone takes part."}
   ]
 };
 
 // ── STATE ──────────────────────────────────────────────────────────────
-const completed = { 1: false, 2: false, 3: false, 4: false, 5: false };
+const completed = { 1: false, 2: false, 3: false, 4: false, 5: false, 6: false, 7: false };
 const quizScores = {};
 const progKey = () => 'obe_progress';
 function loadProgress() { try { const p = JSON.parse(localStorage.getItem(progKey()) || '{}'); Object.assign(quizScores, p.scores); (p.done || []).forEach(n => markComplete(n)); } catch (e) {} }
 
 // ── VIEW SWITCHING ─────────────────────────────────────────────────────
 function showView(name, btn) {
-  ['modules','overview','matrix-tool','attainment-tool'].forEach(v => {
+  ['modules','overview','certificate','matrix-tool','attainment-tool'].forEach(v => {
     document.getElementById('view-' + v).style.display = v === name ? 'block' : 'none';
   });
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
+  if (name === 'certificate') renderCertificate();
   if (name === 'attainment-tool' && document.getElementById('att-calc-rows').children.length === 0) initAttCalc();
   if (name === 'matrix-tool' && document.getElementById('main-matrix-tool').innerHTML === '') initMainMatrix();
 }
@@ -1288,15 +1385,16 @@ function markComplete(n) {
   s.textContent = '✓ Complete';
   s.classList.add('done');
   updateProgress();
-  try { localStorage.setItem(progKey(), JSON.stringify({ done: Object.keys(completed).filter(k => completed[k]), scores: quizScores })); } catch (e) {}
+  saveProgress();
 }
+function saveProgress() { try { localStorage.setItem(progKey(), JSON.stringify({ done: Object.keys(completed).filter(k => completed[k]), scores: quizScores })); } catch (e) {} }
 
 function updateProgress() {
   const done = Object.values(completed).filter(Boolean).length;
-  const pct = Math.round(done / 5 * 100);
+  const pct = Math.round(done / 7 * 100);
   document.getElementById('prog-fill').style.width = pct + '%';
   document.getElementById('prog-pct').textContent = pct + '%';
-  if (pct === 100) document.getElementById('cert-badge').style.display = 'inline-flex';
+  if ([1,2,3,4,5,6,7].every(n => quizScores[n] >= 60)) document.getElementById('cert-badge').style.display = 'inline-flex';
 }
 
 // ── QUIZ ENGINE ────────────────────────────────────────────────────────
@@ -1364,7 +1462,8 @@ function checkAllAnswered(mod) {
     if (parseInt(inp.value) === qs[i].ans) correct++;
   }
   const pct = Math.round(correct / qs.length * 100);
-  quizScores[mod] = pct;
+  quizScores[mod] = Math.max(pct, quizScores[mod] || 0);
+  saveProgress();
   const res = document.getElementById('result-' + mod);
   const sc = document.getElementById('rscore-' + mod);
   const msg = document.getElementById('rmsg-' + mod);
@@ -1374,7 +1473,7 @@ function checkAllAnswered(mod) {
     res.style.border = '1px solid #A9DFBF';
     res.style.borderRadius = 'var(--r)';
     sc.style.color = 'var(--green)';
-    msg.textContent = 'Passed! You have demonstrated understanding of this module.';
+    msg.textContent = 'Passed! ' + ([1,2,3,4,5,6,7].every(n => quizScores[n] >= 60) ? 'That was the last one. Your certificate is ready in the Certificate tab.' : 'You have demonstrated understanding of this module.');
     msg.style.color = 'var(--green)';
     document.querySelector(`#result-${mod} .quiz-restart`).style.color = 'var(--green)';
     document.querySelector(`#result-${mod} .quiz-restart`).style.borderColor = 'var(--green)';
@@ -1664,7 +1763,130 @@ function govEsc(id){const info=GESC[id];const box=document.getElementById('gov-e
 try { ['obe_portal_user','obe_known_users'].forEach(k => localStorage.removeItem(k)); } catch (e) {}
 loadProgress();
 </script>
-<footer class="foot"><div class="wrap"><div class="cols"><div><h4>Dr. I. Siva</h4><p>Principal, Mahendra Engineering College (Autonomous). Professor of Mechanical Engineering, specializing in natural fiber and polymer composite materials.</p></div><div><h4>Site</h4><ul><li><a href="index.html">Home</a></li><li><a href="research.html">Research</a></li><li><a href="classroom.html">Teaching</a></li><li><a href="obe-portal.html">Societal</a></li><li><a href="contact.html">Contact me</a></li></ul></div><div><h4>Profiles</h4><ul><li><a href="https://scholar.google.co.in/citations?hl=en&amp;user=6A0iRpQAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li><li><a href="https://www.scopus.com/authid/detail.uri?authorId=55091139100" target="_blank" rel="noopener">Scopus</a></li><li><a href="https://orcid.org/0000-0001-7505-1273" target="_blank" rel="noopener">ORCID</a></li><li><a href="https://www.webofscience.com/wos/author/record/340320" target="_blank" rel="noopener">Web of Science</a></li><li><a href="https://vidwan.inflibnet.ac.in/profile/167187" target="_blank" rel="noopener">Vidwan</a></li></ul></div></div><div class="end"><span>© <span id="year">2026</span> Dr. I. Siva. Srivilliputtur, Tamil Nadu, India.</span><span id="visits" hidden></span><span>isiva.in</span></div></div></footer>
+<footer class="foot"><div class="wrap"><div class="cols"><div><h4>Dr. I. Siva</h4><p>Principal, Mahendra Engineering College (Autonomous). Professor of Mechanical Engineering, specialising in natural fibre and polymer composite materials.</p></div><div><h4>Site</h4><ul><li><a href="index.html">Home</a></li><li><a href="research.html">Research</a></li><li><a href="classroom.html">Teaching</a></li><li><a href="obe-portal.html">Societal</a></li><li><a href="contact.html">Contact me</a></li></ul></div><div><h4>Profiles</h4><ul><li><a href="https://scholar.google.co.in/citations?hl=en&amp;user=6A0iRpQAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li><li><a href="https://www.scopus.com/authid/detail.uri?authorId=55091139100" target="_blank" rel="noopener">Scopus</a></li><li><a href="https://orcid.org/0000-0001-7505-1273" target="_blank" rel="noopener">ORCID</a></li><li><a href="https://www.webofscience.com/wos/author/record/340320" target="_blank" rel="noopener">Web of Science</a></li><li><a href="https://vidwan.inflibnet.ac.in/profile/167187" target="_blank" rel="noopener">Vidwan</a></li></ul></div></div><div class="end"><span>© <span id="year">2026</span> Dr. I. Siva. Srivilliputtur, Tamil Nadu, India.</span><span id="visits" hidden></span><span>isiva.in</span></div></div></footer>
 <script src="js/portal.js"></script>
-</body>
+<script>
+/* ===== Modules 6 and 7: interactive lessons ===== */
+{
+const WK=[["Natural and social sciences", "The science behind the discipline, with an awareness of the social sciences that matter to it.", ["Heat flow in a fin", "Soil and water chemistry", "Logic behind search and sorting", "Electric and magnetic fields"], "A derivation or numerical that starts from a scientific law"], ["Mathematics and computing", "Mathematics, statistics, data analysis and computing used to model a problem.", ["Regression on wear data", "Rainfall frequency analysis", "Probability in a classifier", "Laplace transforms of a circuit"], "A data set that students analyse, with their working"], ["Engineering fundamentals", "The core theory every engineer in the discipline must know.", ["Strength of materials", "Structural analysis", "Data structures", "Circuit theory"], "Tutorial sheets and test questions on core theory"], ["Specialist knowledge", "Advanced knowledge in one area, much of it at the front edge of the field.", ["Composite laminate theory", "Earthquake-resistant design", "Deep learning", "Power electronics for electric vehicles"], "An elective topic or a question set from recent practice"], ["Design with resources in mind", "Design and operation that considers material use, environmental impact, whole-life cost, reuse and net zero.", ["A bracket that can be recycled", "A building with low embodied carbon", "Code that needs less energy to run", "A solar system sized for lowest life cost"], "A design report with a life-cycle or material comparison"], ["Engineering practice", "The tools, codes and technology used in real engineering work.", ["CNC machining, FEA software", "Site surveying, IS codes", "Version control and testing", "PLC programming"], "Lab records, drawings or a software output with a comment on it"], ["Engineering in society", "The role of engineers in society: public safety, professional duty and sustainable development.", ["Helmet safety tests", "Fire exits in a public hall", "Privacy of user data", "Electrical safety in homes"], "A case discussion on safety or public impact, with student notes"], ["Research literature", "Reading current research, thinking critically and trying creative approaches.", ["Comparing three papers on wear", "Reviewing studies on green concrete", "Testing a claim in a recent paper", "Reviewing new battery studies"], "A short literature review or a critique of one paper"], ["Ethics and inclusion", "Professional ethics, inclusive behaviour and respect for diversity.", ["Reporting a failed test honestly", "Ramps and access for all", "Bias in an algorithm", "Honest energy claims"], "A role play, debate or reflection on an ethical choice"]],SDG=[["No Poverty", "Low-cost tools that raise a small producer's income"], ["Zero Hunger", "Solar dryers, farm machines, cold storage"], ["Good Health and Well-being", "Medical devices, safe machines, air quality"], ["Quality Education", "Open teaching aids, learning tools for schools"], ["Gender Equality", "Tools and workplaces designed for women too"], ["Clean Water and Sanitation", "Water treatment, leak detection, sanitation"], ["Affordable and Clean Energy", "Solar, wind, energy audits, efficient motors"], ["Decent Work and Economic Growth", "Safe workplaces, productivity, new enterprises"], ["Industry, Innovation and Infrastructure", "New materials, resilient structures, start-ups"], ["Reduced Inequalities", "Assistive devices, access for people with disabilities"], ["Sustainable Cities and Communities", "Public transport, safe buildings, waste handling"], ["Responsible Consumption and Production", "Recycling, design for reuse, less material"], ["Climate Action", "Lower emissions, carbon accounting, flood design"], ["Life Below Water", "Plastic waste control, clean discharge to the sea"], ["Life on Land", "Erosion control, land restoration, biodegradable materials"], ["Peace, Justice and Strong Institutions", "Secure and transparent digital systems, anti-corruption tools"], ["Partnerships for the Goals", "Joint projects with industry, villages or other countries"]],REF={"PO1": {"name": "Engineering Knowledge", "wk": "WK1–WK4", "sdg": "4, 9"}, "PO2": {"name": "Problem Analysis", "wk": "WK1–WK4", "sdg": "6, 7, 9, 12, 13"}, "PO3": {"name": "Design and Development of Solutions", "wk": "WK5", "sdg": "3, 6, 7, 9, 11, 12, 13"}, "PO4": {"name": "Investigation of Complex Problems", "wk": "WK8", "sdg": "3, 6, 9, 13, 14, 15"}, "PO5": {"name": "Engineering Tool Usage", "wk": "WK2, WK6", "sdg": "4, 9, 12"}, "PO6": {"name": "The Engineer and the World", "wk": "WK1, WK5, WK7", "sdg": "1, 2, 3, 6, 7, 8, 10, 11, 12, 13, 14, 15"}, "PO7": {"name": "Ethics", "wk": "WK9", "sdg": "5, 10, 16"}, "PO8": {"name": "Individual and Collaborative Teamwork", "wk": "WK9*", "sdg": "5, 8, 10, 17"}, "PO9": {"name": "Communication", "wk": "WK9*", "sdg": "4, 10, 17"}, "PO10": {"name": "Project Management and Finance", "wk": "WK5, WK7*", "sdg": "8, 9, 12"}, "PO11": {"name": "Lifelong Learning", "wk": "WK8", "sdg": "4, 8, 9"}, "PSO1": {"name": "Discipline-specific problem solving", "wk": "WK2, WK3, WK4", "sdg": "4, 9"}, "PSO2": {"name": "Discipline-specific design and technology application", "wk": "WK4, WK5, WK6", "sdg": "7, 9, 12, 13"}, "PSO3": {"name": "Innovation and responsible practice", "wk": "WK7, WK8, WK9", "sdg": "8, 9, 16, 17"}},LAB=[{"n": "Mechanical: Design of Machine Elements", "cos": [["Calculate the stresses in shafts and joints using standard theories of failure.", {"PO1": 3, "PO2": 2}, "Core theory comes first (PO1). Choosing the right failure theory needs analysis (PO2)."], ["Design a gear drive for a given load, comparing materials on life-cycle cost.", {"PO1": 2, "PO3": 3}, "The verb is “design”, so PO3 leads. Theory supports it (PO1). Life-cycle cost is already part of PO3 through WK5."], ["Analyse the fatigue life of a component using simulation software and test data.", {"PO4": 2, "PO5": 3}, "Software use is central (PO5). Interpreting test data is investigation (PO4)."]], "keep": [9, 12], "ev": "SDG 12 is defensible because CO2 compares materials on life-cycle cost. SDG 9 fits if the design task is assessed."}, {"n": "Civil: Environmental Engineering", "cos": [["Calculate the water demand of a town from population data.", {"PO1": 3, "PO2": 2}, "Standard methods (PO1) applied to real population data (PO2)."], ["Design a sewage treatment unit that meets discharge standards.", {"PO3": 3, "PO6": 2}, "A design outcome (PO3). Legal limits and public health bring in PO6."], ["Evaluate the effect of untreated discharge on a nearby community.", {"PO2": 2, "PO6": 3}, "Society, health and environment are the heart of it (PO6), reached through analysis (PO2)."]], "keep": [3, 6], "ev": "SDG 6 is strong: CO2 designs treatment. SDG 3 fits CO3 because it studies the health of a community. The other goals under PO6 need their own evidence."}, {"n": "Computer Science: Machine Learning", "cos": [["Apply regression and classification methods to a given data set.", {"PO1": 3, "PO5": 2}, "Applying known methods (PO1) with modern tools (PO5)."], ["Analyse a model’s results for error and bias across user groups.", {"PO2": 3, "PO7": 2}, "Analysis leads (PO2). Checking for bias is an ethical duty (PO7)."], ["Build and present a team project that solves a local problem using open data.", {"PO3": 3, "PO8": 2, "PO9": 2}, "A solution is built (PO3), in a team (PO8), and presented (PO9)."]], "keep": [9, 10], "ev": "SDG 10 is defensible through CO2, which tests for unfair results. SDG 9 fits if the project gives a working solution."}, {"n": "Electrical: Renewable Energy Systems", "cos": [["Calculate the energy output of a solar photovoltaic array.", {"PO1": 3, "PO2": 2}, "Known relations (PO1) applied to site conditions (PO2)."], ["Design a standalone solar system for a rural clinic within a fixed budget.", {"PO3": 3, "PO6": 2, "PO10": 2}, "Design leads (PO3). A clinic’s needs bring in PO6, and the budget brings in PO10."], ["Investigate the performance of an inverter through laboratory tests.", {"PO4": 3, "PO5": 2}, "A planned investigation (PO4) with instruments and tools (PO5)."]], "keep": [3, 7], "ev": "SDG 7 is strong: clean energy is designed and assessed. SDG 3 fits because the system serves a clinic."}],DM={"Interactive Lecture": {"a": ["Concept questions", "Live poll", "One-minute paper", "Predict & check", "Muddiest point"], "t": ["Whiteboard / smart board", "PPT", "Google Forms", "Mentimeter", "Slido", "NPTEL clips"], "d": "Short explanation broken by questions every 10 minutes or so.", "b": [1, 2, 3], "m": 10, "g": 1, "w": "If nobody answers, it is only a lecture. Plan the questions beforehand."}, "Demonstration Method": {"a": ["Live demo", "Virtual demo", "Predict–observe–explain", "Guided replication"], "t": ["Lab equipment", "PhET / Virtual Labs / MATLAB-Simulink", "Physical models", "Observation sheet", "Document camera"], "d": "Show it working first, then explain why.", "b": [2, 3], "m": 15, "g": 1, "w": "Ask for a prediction before you switch it on."}, "Problem-Based Learning": {"a": ["Problem launch", "Know / need-to-know chart", "Self-directed research", "Team solution"], "t": ["Problem statement sheet", "Google Docs", "Simulation software (MATLAB, Tinkercad, Virtual Labs)", "NPTEL / e-library", "Miro or Padlet"], "d": "Start from a real problem; theory is learned to solve it.", "b": [3, 4, 5, 6], "m": 50, "g": 1, "w": "Needs a clear problem sheet and more than one class. In a large class, work in teams of five or six."}, "Think–Pair–Share": {"a": ["Think", "Pair discussion", "Compare solutions", "Share-out"], "t": ["Printed prompt sheet or slide", "Whiteboard", "Mentimeter", "Padlet", "Timer"], "d": "Think alone, discuss with a neighbour, then share.", "b": [2, 3, 4], "m": 10, "g": 1, "w": "Keep time strictly, or the discussion drifts."}, "Case-Based Learning": {"a": ["Case reading", "Case analysis", "Group recommendation", "Case presentation"], "t": ["Case document (PDF/LMS)", "Canva or PPT", "Moodle / Google Classroom", "Industry reports", "Standards or datasheets"], "d": "Study a real case and recommend what should be done.", "b": [4, 5], "m": 40, "g": 1, "w": "Give the case a day before, not in the class."}, "Flipped Classroom": {"a": ["Pre-class video", "Pre-class quiz", "In-class problem solving", "Doubt clearing"], "t": ["YouTube / NPTEL", "Edpuzzle", "Moodle / Google Classroom", "Google Forms", "OBS Studio or Loom"], "d": "Students watch or read first; class time is for solving.", "b": [2, 3, 4], "m": 50, "g": 1, "w": "Check that the pre-work was done, with a short quiz."}, "Gamification": {"a": ["Quiz contest", "Team tournament", "Leaderboard", "Points & badges"], "t": ["Kahoot", "Quizizz", "Blooket", "Wordwall", "Google Forms", "Moodle badges and leaderboard"], "d": "Points and contests to practise and recall.", "b": [1, 2, 3], "m": 10, "g": 1, "w": "Good for revision, not for a first explanation."}, "Team-Based Learning": {"a": ["Pre-reading", "tRAT", "Application exercise", "Peer evaluation"], "t": ["LMS", "Google Forms or Moodle quiz", "Scratch-off cards (IF-AT)", "Letter cards", "Peer evaluation form"], "d": "Pre-reading, a readiness test, then team application.", "b": [3, 4, 5], "m": 50, "g": 1, "w": "Use peer evaluation so that everyone contributes."}, "Workshop Method": {"a": ["Guided practice", "Hands-on build", "Team mini-build", "Showcase"], "t": ["Lab or workshop tools", "Software IDEs", "CAD (Fusion 360, SolidWorks)", "Arduino / Raspberry Pi kits", "Handouts"], "d": "Hands-on making or coding with guidance.", "b": [3, 6], "m": 50, "g": 0, "w": "Prepare kits and a back-up task for quick finishers."}, "Role Play": {"a": ["Role assignment", "Scenario enactment", "Debrief"], "t": ["Role cards", "Scenario script", "Observation checklist", "Video recording"], "d": "Students act out a professional situation.", "b": [3, 5], "m": 25, "g": 0, "w": "The debrief is where the learning happens. Never skip it."}, "Micro-Teaching": {"a": ["Peer teaching", "Feedback round", "Re-teach"], "t": ["Topic allotment sheet", "Whiteboard or PPT", "Video recording"], "d": "A student teaches a small topic and gets feedback.", "b": [2, 5], "m": 15, "g": 0, "w": "Check the content beforehand, so errors are not taught."}, "Peer Review Method": {"a": ["Rubric review", "Feedback exchange", "Revise & resubmit"], "t": ["Rubric sheet", "Feedback form", "Google Docs comments"], "d": "Students assess each other’s work with a rubric.", "b": [4, 5], "m": 20, "g": 1, "w": "Train them on the rubric with one sample first."}, "Reflective Practice": {"a": ["Exit ticket", "Learning journal", "Lab reflection", "CO self-assessment"], "t": ["Google Forms", "Journal (notebook or Google Docs)", "CO checklist", "e-portfolio (Google Sites)", "Padlet"], "d": "Students look back at what they learned and what is unclear.", "b": [2, 5], "m": 5, "g": 1, "w": "Read the exit tickets and act on them next class."}},MATCH=[["Students compare the life-cycle cost of two gear materials before choosing one.", ["WK5", "WK3", "WK9"], 0, "Whole-life cost and resource use in a design belong to WK5."], ["Students fit a curve to test data and report the error.", ["WK7", "WK2", "WK8"], 1, "Data analysis and modelling are WK2."], ["Students read three recent papers and say which result they trust, and why.", ["WK4", "WK6", "WK8"], 2, "Engaging with research literature critically is WK8."], ["Students discuss who is responsible when a footbridge fails.", ["WK7", "WK1", "WK2"], 0, "Public safety and professional duty in society are WK7."], ["Students use FEA software to check a hand calculation.", ["WK9", "WK6", "WK5"], 1, "Using current engineering tools and practice is WK6."], ["A team must decide whether to report a failed test before a deadline.", ["WK2", "WK5", "WK9"], 2, "An honest professional choice is ethics, WK9."]],JUDGE=[["Thermodynamics maps to SDG 7 because energy is mentioned in Unit 1.", "A mention is not evidence. Ask what students do about clean or affordable energy, and how it is assessed.", 1], ["In Water Supply Engineering, students design a treatment unit for a village, marked with a rubric. Mapped to SDG 6.", "The task, the goal and the assessment all meet. This is a claim you can show.", 0], ["Engineering Mathematics maps to SDG 4 because it is education.", "Every course would then map to SDG 4, so the claim says nothing. Leave it out unless students improve someone's learning.", 1], ["In a materials course, students redesign packaging to cut plastic by 30% and defend it in a viva. Mapped to SDG 12.", "Less material use is measured, and the viva is assessed. Strong.", 0], ["A programming course maps to SDG 5 because there are women in the class.", "SDG 5 is about gender equality as an outcome, not who is enrolled.", 1], ["In a machine learning course, students test a model for unfair results across groups and report the gap. Mapped to SDG 10.", "The activity deals directly with inequality, and the report is evidence.", 0]],CHECK=["Each CO starts with one measurable verb and has a Bloom level", "The course has about 5 or 6 COs", "Every CO maps to at least one PO, and not to all of them", "Each 3 in the matrix can be proved by a question, task or rubric", "WKs and SDGs follow through the POs, or are mapped directly only where the syllabus supports it", "Each SDG that is claimed has an activity and an assessment behind it", "Each topic has a delivery method, an activity and a tool that suit its level", "Assignments ask for the same or a higher level than the lesson", "Marks are allotted to every CO", "Last year’s attainment and the action taken are recorded"];
+const BL=['Remember','Understand','Apply','Analyse','Evaluate','Create'],POL=Object.keys(REF).filter(k=>!k.startsWith('PSO'));
+const $=id=>document.getElementById(id),h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+const btn=(c,x,f)=>{const b=h('button',c,x);b.type='button';b.addEventListener('click',f);return b};
+const nums=s=>{const o=[];s.replace(/WK|\*/g,'').split(',').forEach(p=>{const [a,b]=p.split('–').map(Number);for(let i=a;i<=(b||a);i++)o.push(i)});return o};
+const store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+// a row of choices that opens one card
+function explorer(box,items,draw){const row=h('div','lx-row'),card=h('div','lx-card');card.setAttribute('aria-live','polite');
+ const open=i=>{[...row.children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));card.replaceChildren();draw(card,i);box.dataset.at=i};
+ items.forEach((t,i)=>row.append(btn('lx-pick',t,()=>open(i))));box.append(row,card);open(0);return open}
+const line=(card,k,v)=>{const p=h('p');p.append(h('b','',k+' '),v);card.append(p)};
+// WK explorer, by branch
+{const box=$('lx-wk'),B=['Mechanical','Civil','Computer Science','Electrical'];let br=0;const lab=h('label','lx-lab','Your branch ');const s=h('select');B.forEach((b,i)=>{const o=h('option','',b);o.value=i;s.append(o)});lab.append(s);box.append(lab);
+ const open=explorer(box,WK.map((w,i)=>'WK'+(i+1)),(c,i)=>{const w=WK[i];c.append(h('h4','','WK'+(i+1)+': '+w[0]),h('p','',w[1]));line(c,'In your branch:',w[2][br]);line(c,'Evidence you could keep:',w[3]);
+  const po=POL.filter(p=>nums(REF[p].wk).includes(i+1)&&!REF[p].wk.includes('*'));line(c,'Named in:',po.join(', ')||'no PO')});
+ s.addEventListener('change',()=>{br=+s.value;open(+box.dataset.at)})}
+explorer($('lx-sdg'),SDG.map((s,i)=>String(i+1)),(c,i)=>{c.append(h('h4','','SDG '+(i+1)+': '+SDG[i][0]));line(c,'Engineering touches it through:',SDG[i][1]+'.');
+ line(c,'Indicatively linked to:',POL.filter(p=>nums(REF[p].sdg).includes(i+1)).join(', '));line(c,'Ask yourself:','What will my students do about this, and where will I mark it?')});
+// quick exercises with instant feedback
+function drill(box,items,done){const score=h('p','lx-score');let ok=0,n=0;const say=()=>{score.textContent=n?ok+' right out of '+n+(n===items.length?'. '+(ok===n?'Excellent!':ok>=n*.6?'Good work. Read the notes on the ones you missed.':'Have another look at the lesson above, then try again.'):''):items.length+' to answer'};
+ items.forEach((it,i)=>{const d=h('div','lx-item'),r=h('div','lx-row'),note=h('p','lx-note');note.hidden=true;note.setAttribute('role','status');d.append(h('p','lx-q',(i+1)+'. '+it.q),r,note);
+  it.o.forEach((o,j)=>r.append(btn('lx-pick',o,()=>{if(d.dataset.done)return;d.dataset.done=1;n++;const good=j===it.a;if(good)ok++;[...r.children].forEach((b,k)=>{b.disabled=true;if(k===it.a)b.classList.add('ok');else if(k===j)b.classList.add('no')});note.textContent=(good?'Right. ':'Not quite. ')+it.w;note.hidden=false;say()})));box.append(d)});
+ say();box.append(score,btn('btn btn-outline','Start again',()=>{box.replaceChildren();drill(box,items)}))}
+drill($('lx-match'),MATCH.map(m=>({q:m[0],o:m[1],a:m[2],w:m[3]})));
+drill($('lx-judge'),JUDGE.map(m=>({q:m[0],o:['Strong claim','Forced claim'],a:m[2],w:m[1]})));
+// which route
+{const box=$('lx-route'),start=()=>{box.replaceChildren();const ask=(q,y,n)=>{const d=h('div','lx-item'),r=h('div','lx-row');d.append(h('p','lx-q',q),r);[['Yes',y],['No',n]].forEach(([t,f])=>r.append(btn('lx-pick',t,e=>{[...r.children].forEach(b=>{b.disabled=true});e.currentTarget.classList.add('on');f()})));box.append(d)};
+ const end=(t,w,u)=>{const c=h('div','lx-card');c.setAttribute('role','status');c.append(h('h4','',t),h('p','',w));const a=h('a','btn btn-primary','Open this course plan');a.href=u;const r=h('div','lx-row');r.append(a,btn('btn btn-outline','Ask me again',start));c.append(r);box.append(c)};
+ ask('Will your programme submit the new NBA format with 11 POs?',()=>ask('Was the syllabus written with WKs and SDGs in mind?',()=>ask('Can you show a task and an assessment for each WK and SDG link?',()=>end('Direct mapping','Your syllabus supports it and you have the evidence.','course-plan-new.html'),()=>end('Integrated mapping','Without evidence for each link, let the WKs and SDGs follow through the POs.','course-plan-integrated.html')),()=>end('Integrated mapping','Map COs to POs and PSOs only. It is honest, and easier to defend.','course-plan-integrated.html')),()=>end('Old format','Stay with the 12 POs until your programme moves to the new format.','course-plan-old.html'))};start()}
+// practice lab
+{const box=$('lx-lab');let c=0,map={},keep=new Set();const lab=h('label','lx-lab','Sample course '),s=h('select');LAB.forEach((l,i)=>{const o=h('option','',l.n);o.value=i;s.append(o)});lab.append(s);const body=h('div');box.append(lab,body);
+ const draw=()=>{const L=LAB[c];body.replaceChildren();const w=h('div','lx-scroll'),t=h('table','ipo-table lx-map'),hd=h('tr');hd.append(h('th','','Course outcome'),...POL.map(p=>{const th=h('th','',p);th.title=REF[p].name;return th}));t.append(hd);
+  L.cos.forEach((co,i)=>{const r=h('tr'),d=h('td');d.append(h('b','','CO'+(i+1)+' '),co[0]);r.append(d);POL.forEach(p=>{const k=i+p,v=map[k]||0,td=h('td'),b=btn('ipo-cell-btn s'+v,v||'-',()=>{map[k]=(v+1)%4;keep.clear();draw();body.querySelector('[data-k="'+k+'"]').focus()});b.dataset.k=k;b.setAttribute('aria-label','CO'+(i+1)+' to '+p+' '+REF[p].name+', level '+(v||'blank'));td.append(b);r.append(td)});t.append(r)});w.append(t);body.append(w);
+  const used=POL.filter(p=>L.cos.some((_,i)=>map[i+p])),wk=new Set(),sd=new Set();used.forEach(p=>{nums(REF[p].wk).forEach(n=>wk.add(n));nums(REF[p].sdg).forEach(n=>sd.add(n))});
+  const res=h('div','lx-card');res.append(h('h4','','What follows from your mapping'));
+  const chips=(n,on,lbl,f)=>{const r=h('div','lx-row');for(let i=1;i<=n;i++){const a=on.has(i),b=f?btn('lx-chip',lbl+i,()=>f(i)):h('span','lx-chip',lbl+i);if(a)b.classList.add('on');if(f){b.disabled=!a;b.title=SDG[i-1][0];b.setAttribute('aria-pressed',keep.has(i))}r.append(b)}return r};
+  res.append(h('p','','WKs, through the POs:'),chips(9,wk,'WK'),h('p','','Indicative SDGs. Click the ones you could prove with a task and an assessment:'),chips(17,sd,'',i=>{keep.has(i)?keep.delete(i):keep.add(i);draw()}));
+  const tips=[];L.cos.forEach((_,i)=>{const n=POL.filter(p=>map[i+p]).length;if(n>4)tips.push('CO'+(i+1)+' is mapped to '+n+' POs. Two or three strong links are easier to prove.')});if(used.includes('PO6'))tips.push('PO6 brings in 12 SDGs. Keep only the ones this course can show.');if(tips.length){const u=h('ul','lx-tips');tips.forEach(x=>u.append(h('li','',x)));res.append(u)}
+  if(keep.size)line(res,'Your SDG statement:','Through its mapped POs, this course supports '+[...keep].sort((a,b)=>a-b).map(n=>'SDG '+n+' ('+SDG[n-1][0]+')').join(', ')+', with a task and an assessment for each.');
+  body.append(res);const r=h('div','lx-row'),fb=h('div');fb.setAttribute('aria-live','polite');r.append(btn('btn btn-primary','Compare with our answer',()=>{fb.replaceChildren();if(!used.length){fb.append(h('p','lx-note','Map at least one cell first, then compare.'));return}
+   L.cos.forEach((co,i)=>{const d=h('div','lx-item'),m=co[1],good=[],miss=[],extra=[],lev=[];POL.forEach(p=>{const a=map[i+p]||0,b=m[p]||0;if(a&&b)(a===b?good:lev).push(a===b?p:p+' (you '+a+', we '+b+')');else if(b)miss.push(p+' ('+b+')');else if(a)extra.push(p)});
+    d.append(h('p','lx-q','CO'+(i+1)+': '+Object.entries(m).map(([p,v])=>p+' '+v).join(', ')),h('p','',co[2]));const say=[];if(good.length)say.push('You agree on '+good.join(', ')+'.');if(lev.length)say.push('Different level: '+lev.join(', ')+'.');if(miss.length)say.push('You left out '+miss.join(', ')+'.');if(extra.length)say.push('You added '+extra.join(', ')+'. Could you prove it with a question or task?');d.append(h('p','lx-note',say.join(' ')));fb.append(d)});
+   const e=h('div','lx-card');e.append(h('h4','','SDGs we would keep: '+L.keep.join(' and ')),h('p','',L.ev),h('p','','Ours is one sound answer, not the only one. What matters is that you can give a reason.'));fb.append(e)}),btn('btn btn-outline','Clear',()=>{map={};keep.clear();draw()}));body.append(r,fb)};
+ s.addEventListener('change',()=>{c=+s.value;map={};keep.clear();draw()});draw()}
+// delivery methods
+const DN=Object.keys(DM),lev=a=>a.map(n=>BL[n-1]).join(', ');
+explorer($('lx-dm'),DN,(c,i)=>{const m=DM[DN[i]];c.append(h('h4','',DN[i]),h('p','',m.d));line(c,'Activities:',m.a.join(', '));line(c,'Tools:',m.t.join(', '));line(c,'Suits:',lev(m.b));line(c,'Time:','about '+m.m+' minutes');line(c,'Watch out:',m.w)});
+// plan one class
+{const box=$('lx-plan'),f=h('div','lx-form'),sel=(l,o)=>{const a=h('label','lx-lab',l+' '),s=h('select');o.forEach(([t,v])=>{const e=h('option','',t);e.value=v;s.append(e)});a.append(s);f.append(a);return s};
+ const lv=sel('Bloom level',BL.map((b,i)=>[b,i+1])),sz=sel('Class size',[['Up to 40',0],['More than 40',1]]),tm=sel('Class length',[['50 minutes',50],['100 minutes',100]]);lv.value=3;const out=h('div');let plan=[];box.append(f,out);
+ const draw=()=>{out.replaceChildren();const L=+lv.value,big=+sz.value,T=+tm.value,fit=DN.filter(n=>DM[n].b.includes(L)&&(!big||DM[n].g)),used=plan.reduce((s,n)=>s+DM[n].m,0);
+  out.append(h('p','lx-q','Methods that suit '+BL[L-1]+(big?' in a large class':'')+'. Add the ones you want:'));const r=h('div','lx-row');fit.forEach(n=>{const b=btn('lx-pick',n+' · '+DM[n].m+' min',()=>{plan.push(n);draw()});b.disabled=used+DM[n].m>T;r.append(b)});out.append(r);
+  const c=h('div','lx-card');c.setAttribute('aria-live','polite');c.append(h('h4','','Your class: '+used+' of '+T+' minutes'));
+  if(!plan.length)c.append(h('p','','Nothing added yet.'));else{const ol=h('ol','lx-plan');plan.forEach((n,i)=>{const li=h('li'),m=DM[n];li.append(h('b','',n),' for '+m.m+' minutes. Activity: '+m.a[0]+'. Tool: '+m.t[0]+'. ',btn('lx-x','Remove',()=>{plan.splice(i,1);draw()}));ol.append(li)});c.append(ol);
+   if(used<T)c.append(h('p','','You have '+(T-used)+' minutes left for explanation, doubts and attendance.'));c.append(h('p','','Write these as separate delivery lines for the same topic in your course plan.'))}
+  out.append(c)};[lv,sz,tm].forEach(s=>s.addEventListener('change',()=>{plan=[];draw()}));draw()}
+// readiness checklist
+{const box=$('lx-check'),on=new Set(store('obe_cp_check')||[]),p=h('p','lx-score');p.setAttribute('role','status');const say=()=>{p.textContent=on.size+' of '+CHECK.length+' done. '+(on.size===CHECK.length?'Your course plan is ready for review.':on.size>=7?'Nearly there.':'Work through the rest before you submit it.')};
+ CHECK.forEach((t,i)=>{const l=h('label','lx-tick'),c=h('input');c.type='checkbox';c.checked=on.has(i);c.addEventListener('change',()=>{c.checked?on.add(i):on.delete(i);store('obe_cp_check',[...on]);say()});l.append(c,h('span','',t));box.append(l)});say();box.append(p)}
+}
+</script>
+<style>
+/* certificate */
+.ct figure,.ct-side{min-width:0}.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:32px clamp(28px,4vw,56px);align-items:start}.ct h2{font:600 30px/1.2 var(--h);margin:0 0 10px}.ct p{margin:0 0 14px}.ct ol{list-style:none;margin:0 0 24px;padding:0;border-top:1px solid var(--line)}.ct li{display:flex;justify-content:space-between;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding:8px 0;min-height:48px}.ct li span{min-width:0}.ct li b{flex:none;font-weight:600;white-space:nowrap}.ct li button{font:600 15.5px var(--b);color:var(--acc);background:none;border:0;padding:8px 0;min-height:32px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;white-space:nowrap}
+.ct label{display:block;font-weight:600;margin:0 0 16px}.ct input{display:block;width:100%;box-sizing:border-box;margin-top:6px;font:500 17px var(--b);min-height:48px;padding:8px 12px;border:1px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink)}.ct-note,.ct figcaption{color:var(--soft);font-size:15.5px}.ct-row{display:flex;flex-wrap:wrap;gap:10px}.ct figure{margin:0;position:sticky;top:96px}.ct canvas{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px}.ct figcaption{margin-top:10px}#ct-said:empty{display:none}#ct-said{margin-top:14px;font-weight:600}button.cert-badge{font-family:inherit;min-height:36px;cursor:pointer}
+@media(max-width:960px){.ct{grid-template-columns:minmax(0,1fr)}.ct figure{position:static;grid-row:2}}
+</style>
+<script>
+/* ===== Certificate: made here in the browser, nothing is sent ===== */
+{
+const $=i=>document.getElementById(i),N=[...document.querySelectorAll('.module-card .module-title')].map(e=>e.textContent.trim()),cv=$('ct-canvas'),x=cv.getContext('2d');
+const mem=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k)||'';localStorage.setItem(k,v)}catch(e){return''}};
+const passed=n=>(quizScores[n]||0)>=60,all=()=>N.every((_,i)=>passed(i+1)),avg=()=>Math.round(N.reduce((a,_,i)=>a+quizScores[i+1],0)/N.length);
+const H='"Newsreader","Noto Serif Tamil","Nirmala UI","Latha",Georgia,serif',B='"Figtree","Noto Sans Tamil","Nirmala UI","Latha",Arial,sans-serif';
+const fit=(t,f,s,w)=>{do{x.font=f.replace('#',s);s-=2}while(x.measureText(t).width>w&&s>26)};
+const layer=(cx,cy,a,c,edge)=>{const h=a*.5,t=34;x.fillStyle=edge;x.beginPath();x.moveTo(cx-a,cy);x.lineTo(cx,cy+h);x.lineTo(cx+a,cy);x.lineTo(cx+a,cy+t);x.lineTo(cx,cy+h+t);x.lineTo(cx-a,cy+t);x.fill();x.fillStyle=c;x.beginPath();x.moveTo(cx,cy-h);x.lineTo(cx+a,cy);x.lineTo(cx,cy+h);x.lineTo(cx-a,cy);x.fill();
+ x.save();x.clip();x.strokeStyle='rgba(255,255,255,.17)';x.lineWidth=3;for(let i=-a;i<=a;i+=30){x.beginPath();x.moveTo(cx+i,cy-h+Math.abs(0)-200);x.moveTo(cx-a+(i+a)/2,cy-(i+a)/4);x.lineTo(cx+(i+a)/2,cy+h-(i+a)/4);x.stroke();x.beginPath();x.moveTo(cx-a+(i+a)/2,cy+(i+a)/4);x.lineTo(cx+(i+a)/2,cy-h+(i+a)/4);x.stroke()}x.restore()};
+function draw(){const ok=all(),name=$('ct-name').value.trim(),org=$('ct-org').value.trim(),L=790,W=1560;
+ x.textAlign='left';x.textBaseline='alphabetic';x.fillStyle='#fff';x.fillRect(0,0,2480,1754);x.fillStyle='#0f3f3b';x.fillRect(0,0,640,1754);
+ layer(320,1010,225,'#a8743c','#5e3a1c');layer(320,860,225,'#3b5551','#16302e');layer(320,710,225,'#b9c6c8','#7d8d90');layer(320,560,225,'#2c7a78','#174b4a');layer(320,410,225,'#d9562a','#8f2f10');
+ x.fillStyle='#fff';x.textAlign='center';x.font='500 74px '+H;x.fillText('Dr. I. Siva',320,1450);x.font='500 36px '+B;x.fillStyle='#f3dc94';x.fillText('www.isiva.in',320,1515);x.textAlign='left';
+ x.fillStyle='#14524c';x.font='500 122px '+H;x.fillText('Certificate of Completion',L,290);
+ x.fillStyle='#4b5b58';x.font='400 42px '+B;x.fillText('This certifies that',L,430);
+ x.fillStyle=name?'#17211f':'#9aa5a2';fit(name||'Your name',"600 #px "+H,104,W);x.fillText(name||'Your name',L,560);
+ let y=608;x.fillStyle='#c9952b';x.fillRect(L,y,W,4);y+=72;
+ if(org){x.fillStyle='#17211f';fit(org,"500 #px "+B,42,W);x.fillText(org,L,y);y+=98}else y+=24;
+ x.fillStyle='#4b5b58';x.font='400 42px '+B;x.fillText('has completed the free online self-study training in',L,y);y+=88;
+ x.fillStyle='#17211f';x.font='600 70px '+H;x.fillText('Outcome-Based Education',L,y);y+=66;
+ x.fillStyle='#4b5b58';x.font='400 38px '+B;x.fillText('Seven modules, 79 quiz questions, about 6 hours of study',L,y);y=1062;
+ x.font='500 34px '+B;N.forEach((n,i)=>{const c=i<4?0:1,r=i%4;x.fillStyle='#bf3c12';x.fillText(i+1,L+c*790,y+r*62);x.fillStyle='#17211f';x.fillText(n,L+44+c*790,y+r*62)});
+ x.fillStyle='#d5dcda';x.fillRect(L,1338,W,3);
+ const col=(t,v,c)=>{x.fillStyle='#4b5b58';x.font='400 32px '+B;x.fillText(t,c,1400);x.fillStyle='#17211f';x.font='600 46px '+H;x.fillText(v,c,1462)};
+ const d=ok?new Date(mem('obe_cert_date')||Date.now()).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}):'Date';
+ col('Completed on',d,L);col('Average quiz score',ok?avg()+'%':'Score',L+560);col('Course author','Dr. I. Siva',L+1090);
+ x.fillStyle='#4b5b58';x.font='400 29px '+B;x.fillText('Self-study course at www.isiva.in/obe-portal.html. Quizzes were marked online; the learner entered the name.',L,1610);
+ if(!ok){x.save();x.translate(1560,900);x.rotate(-.42);x.textAlign='center';x.fillStyle='rgba(191,60,18,.13)';x.font='600 400px '+H;x.fillText('SAMPLE',0,130);x.restore()}
+}
+function render(){const ok=all(),left=N.filter((_,i)=>!passed(i+1)).length;
+ if(ok&&!mem('obe_cert_date'))mem('obe_cert_date',new Date().toISOString());
+ $('ct-lead').textContent=ok?'Well done. You have passed all seven quizzes. Enter your name and download your certificate.':'Score 60% or more in each of the seven quizzes and your certificate opens here. '+(left===7?'You can retake a quiz as often as you like.':left+(left===1?' quiz':' quizzes')+' to go.');
+ const ol=$('ct-list');ol.replaceChildren();N.forEach((n,i)=>{const li=document.createElement('li'),s=document.createElement('span');s.textContent=(i+1)+'. '+n;li.append(s);if(passed(i+1)){const b=document.createElement('b');b.textContent='Passed, '+quizScores[i+1]+'%';li.append(b)}else{const b=document.createElement('button');b.type='button';b.textContent=quizScores[i+1]!==undefined?'Try again ('+quizScores[i+1]+'%)':'Take the quiz';b.setAttribute('aria-label',b.textContent+', module '+(i+1));b.onclick=()=>go(i+1);li.append(b)}ol.append(li)});
+ $('ct-form').hidden=!ok;cv.setAttribute('aria-label',ok?'Preview of your certificate':'Sample of the certificate');draw()}
+function go(n){showView('modules',document.querySelector('.tab-btn'));if(!$('body-'+n).classList.contains('open'))toggleModule(n);if(quizScores[n]!==undefined)restartQuiz(n);const t=[...document.querySelectorAll('#body-'+n+' .inner-tab')].find(b=>/quiz/i.test(b.getAttribute('onclick')));innerTab(n,'quiz',t);$('card-'+n).scrollIntoView({block:'start'})}
+window.openCertificate=()=>{const b=$('ct-tab');showView('certificate',b);b.scrollIntoView({block:'center'})};
+window.renderCertificate=render;
+const file=e=>('OBE certificate '+$('ct-name').value.trim()).replace(/[\\/:*?"<>|.]+/g,' ').replace(/\s+/g,' ').trim()+e;
+const save=(b,n)=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),20000);$('ct-said').textContent='Saved as '+n};
+const ready=()=>{if(!all())return false;if(!$('ct-name').value.trim()){$('ct-said').textContent='Please enter your name first.';$('ct-name').focus();return false}draw();return true};
+// one A4 landscape page holding the picture
+async function pdf(){const j=new Uint8Array(await(await new Promise(r=>cv.toBlob(r,'image/jpeg',.94))).arrayBuffer()),E=new TextEncoder(),P=[],off=[];let len=0;const put=d=>{const b=typeof d==='string'?E.encode(d):d;P.push(b);len+=b.length},obj=(n,d)=>{off[n]=len;put(n+' 0 obj\n'+d)};const c='q 841.89 0 0 595.28 0 0 cm /I Do Q';
+ put('%PDF-1.4\n');obj(1,'<</Type/Catalog/Pages 2 0 R>>\nendobj\n');obj(2,'<</Type/Pages/Kids[3 0 R]/Count 1>>\nendobj\n');obj(3,'<</Type/Page/Parent 2 0 R/MediaBox[0 0 841.89 595.28]/Resources<</XObject<</I 5 0 R>>>>/Contents 4 0 R>>\nendobj\n');obj(4,'<</Length '+c.length+'>>\nstream\n'+c+'\nendstream\nendobj\n');
+ obj(5,'<</Type/XObject/Subtype/Image/Width 2480/Height 1754/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length '+j.length+'>>\nstream\n');put(j);put('\nendstream\nendobj\n');const at=len;put('xref\n0 6\n0000000000 65535 f \n'+off.slice(1).map(o=>String(o).padStart(10,'0')+' 00000 n \n').join('')+'trailer\n<</Size 6/Root 1 0 R>>\nstartxref\n'+at+'\n%%EOF');return new Blob(P,{type:'application/pdf'})}
+$('ct-form').addEventListener('submit',async e=>{e.preventDefault();if(ready())save(await pdf(),file('.pdf'))});
+$('ct-png').addEventListener('click',()=>{if(ready())cv.toBlob(b=>save(b,file('.png')),'image/png')});
+for(const[i,k]of[['ct-name','obe_cert_name'],['ct-org','obe_cert_org']]){$(i).value=mem(k);$(i).addEventListener('input',()=>{mem(k,$(i).value);$('ct-said').textContent='';draw()})}
+render();if(document.fonts)Promise.all(['500 74px Newsreader','600 74px Newsreader','400 40px Figtree','500 40px Figtree'].map(f=>document.fonts.load(f))).then(draw,()=>{});
+}
+</script>
+<style>
+.credit{margin-top:40px;padding-top:28px;border-top:1px solid currentColor;max-width:820px}.credit h3{font:600 23px/1.3 var(--h);margin:0 0 8px}.credit p{font-size:17px;line-height:1.55;margin:0 0 14px;max-width:68ch}.credit .line{font-weight:600}.credit .row{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}.credit small{font-size:15px}
+</style></body>
 </html>
