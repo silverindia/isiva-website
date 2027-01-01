@@ -112,3 +112,17 @@ nav.toc a{padding:8px 0;font:600 16px/1.35 var(--b);color:var(--soft);border:0;b
 @media(max-width:900px){.layout{display:block}}
 @media(max-width:640px){.module-header,.sh{align-items:flex-start}.module-right{flex-direction:column;align-items:flex-end;gap:6px}.module-time{font-size:15px!important}.pyr-wrap{grid-template-columns:minmax(0,1fr)}.tg{min-width:0}}
 @media print{.top,.foot,.page-hero,.cta-section,.hero-tabs,.tab-nav{display:none!important}}
+
+/* mapping tables: keep every column in view on a laptop */
+#mappingTable :is(th,td),#wkTable :is(th,td){padding-inline:3px}#mappingTable td select,#wkTable td select{min-width:44px;padding:6px 2px}#wkTable td textarea{min-width:190px}#mappingTable th,#wkTable th{font-size:14px;text-align:center}
+
+/* lesson plan: content delivery lines under each topic */
+table.lesson tr:has(+.delivery-row)>td{border-bottom:0}.delivery-row>td{padding-top:0!important}
+.delivery{display:grid;gap:8px;justify-items:start;padding-bottom:6px}.delivery-head,.delivery-line{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 40px;gap:10px;width:100%;align-items:start}
+.delivery-head b{font-size:14px;font-weight:600;color:var(--soft)}.pick-one{display:grid;gap:6px}.delivery-wait{color:var(--soft);font-size:15px;padding:10px 0}
+@media(max-width:700px){.unit-block{padding:12px}.delivery{min-width:0}.delivery-head{display:none}.delivery-line{grid-template-columns:minmax(0,1fr) 40px;padding-bottom:10px;border-bottom:1px solid var(--line)}.delivery-line>.pick-one,.delivery-line>span{grid-column:1}.delivery-line>.btn{grid-column:2;grid-row:1}}
+
+#say{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);z-index:50;max-width:min(560px,calc(100vw - 32px));background:#14211f;color:#fff;font:600 16px/1.45 var(--b);padding:14px 20px;border-radius:8px;box-shadow:0 10px 30px #0005;opacity:0;visibility:hidden;transition:.2s;white-space:pre-line}#say.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+#integTable td input{padding:8px 8px;font-size:15px}#integTable .is-mapped>td{background:var(--tint)}#integTable .is-mapped>td:first-child{box-shadow:inset 4px 0 0 var(--btn)}#integTable td:first-child{padding-left:12px}#integTable .faint{color:var(--soft)}#integTable [aria-invalid=true]{outline:2px solid var(--acc)}
+.reached{background:var(--straw);color:var(--strawink);padding:14px 18px;border-radius:8px;margin:14px 0 18px}
